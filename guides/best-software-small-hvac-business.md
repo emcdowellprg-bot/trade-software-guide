@@ -250,6 +250,8 @@ Under the table, the page says all packages are now available for in-home reside
 
 The [HVAC page](https://www.servicetitan.com/industries/hvac-software) repeats the four-truck sentence and says a one-to-two-truck shop that is just starting out may be better served by a lighter, cheaper tool. It describes membership renewals, a pricebook, service agreements, and a two-way QuickBooks sync. Pricebook Pro and Integrated Financing appear as named products in the site navigation. The HVAC page does not say they are included in Core, and it does not print a price for either one. A one-truck shop is outside the four-truck sentence. A shop of about four trucks still cannot read a price off the page.
 
+The head-to-head with Jobber, including memberships, the pricebook, and the contract, is [Jobber vs ServiceTitan for a small HVAC business]({{ '/guides/jobber-vs-servicetitan-small-hvac/' | relative_url }}). Prices and plan gates on that page were checked December 11, 2026.
+
 ## FreshBooks
 
 FreshBooks is the invoicing and accounting option, not a dispatch product. The [pricing page](https://www.freshbooks.com/pricing) sells Lite, Plus, and Premium, and it names a Select plan with no dollar amount in the page data. The same page says the client limit counts active and archived clients. Deleting a client frees a spot. Deleted clients' invoices remain available.
