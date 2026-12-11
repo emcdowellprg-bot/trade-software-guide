@@ -12,7 +12,7 @@ A one-to-three-truck HVAC company is usually choosing software for the same kind
 
 Use this if you run residential or light-commercial HVAC with one, two, or three trucks. That is the owner still on the phone, plus a few techs who need the day's schedule on their own phones. It also fits a solo tech who writes the invoice in the driveway.
 
-It is not a comparison of enterprise HVAC systems. Both companies sell a top tier, Jobber Plus and Housecall Pro MAX, aimed at larger crews. Those tiers are in the pricing section so you can see the price, and then ignore them unless you specifically need route optimization, a sales pipeline, or an included receptionist.
+It is not a comparison of enterprise HVAC systems. Both companies sell a top tier, Jobber Plus and Housecall Pro MAX, aimed at larger crews. Those tiers are in the pricing section so you can see the price, and then ignore them unless you specifically need route optimization, a sales pipeline, or an included receptionist. ServiceTitan is the other product owners at this size ask about. That comparison is [Jobber vs ServiceTitan for a small HVAC business]({{ '/guides/jobber-vs-servicetitan-small-hvac/' | relative_url }}).
 
 ## Quick answer
 
