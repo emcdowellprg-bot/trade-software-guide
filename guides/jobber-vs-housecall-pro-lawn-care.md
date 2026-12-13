@@ -12,7 +12,7 @@ A small lawn or landscape company is usually buying software for a Monday route:
 
 Use this if you mow, maintain, or landscape with one person or a crew of up to about ten, and the owner still builds the week. That includes a solo mower who invoices from the truck, a crew that runs recurring residential routes, and a small landscape company that also sells cleanups, plantings, or design-build work.
 
-It is not a comparison with lawn-only products such as Service Autopilot, Yardbook, or Lawn Pro. It is also not Housecall Pro's HVAC package. Lawn and landscaping are on Housecall Pro's standard plans. The help center publishes separate package overviews for HVAC, plumbing, and electrical, and none for lawn.
+It is not a comparison with lawn-only products such as Service Autopilot or Lawn Pro. Yardbook against Jobber, including the free plan and the 1% card fee, is [Yardbook vs Jobber for a small lawn care business]({{ '/guides/yardbook-vs-jobber-lawn-care/' | relative_url }}). It is also not Housecall Pro's HVAC package. Lawn and landscaping are on Housecall Pro's standard plans. The help center publishes separate package overviews for HVAC, plumbing, and electrical, and none for lawn.
 
 ## Quick answer
 
