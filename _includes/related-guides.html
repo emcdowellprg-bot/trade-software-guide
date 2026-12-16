@@ -1,0 +1,37 @@
+{%- assign all_guides = site.pages | where_exp: "item", "item.trade" -%}
+{%- assign same_trade = all_guides | where: "trade", page.trade | sort_natural: "title" -%}
+{%- assign sibling_count = same_trade.size | minus: 1 -%}
+{%- if sibling_count > 0 -%}
+<section class="related">
+  <h2>Related guides</h2>
+  <p>More on {{ page.trade }}.</p>
+  <ul>
+    {%- for guide in same_trade -%}
+      {%- unless guide.url == page.url -%}
+      <li><a href="{{ guide.url | relative_url }}">{{ guide.title }}</a></li>
+      {%- endunless -%}
+    {%- endfor -%}
+  </ul>
+</section>
+{%- else -%}
+  {%- assign related_names = site.data.related_trades[page.trade] -%}
+  {%- assign link_count = 0 -%}
+  {%- for trade_name in related_names -%}
+    {%- assign chunk = all_guides | where: "trade", trade_name -%}
+    {%- assign link_count = link_count | plus: chunk.size -%}
+  {%- endfor -%}
+  {%- if link_count > 0 -%}
+<section class="related">
+  <h2>Related guides</h2>
+  <p>Similar trades, until there is another {{ page.trade }} guide.</p>
+  <ul>
+    {%- for trade_name in related_names -%}
+      {%- assign chunk = all_guides | where: "trade", trade_name | sort_natural: "title" -%}
+      {%- for guide in chunk -%}
+      <li><a href="{{ guide.url | relative_url }}">{{ guide.title }}</a></li>
+      {%- endfor -%}
+    {%- endfor -%}
+  </ul>
+</section>
+  {%- endif -%}
+{%- endif -%}
