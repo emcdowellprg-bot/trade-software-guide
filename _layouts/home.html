@@ -5,16 +5,20 @@ layout: default
   <h1>{{ page.title }}</h1>
   {{ content }}
   <h2>Guides</h2>
-  <ul class="guide-list">
-    {% assign guides = site.pages | where_exp: "item", "item.trade" %}
-    {% assign guides = guides | sort: "title" %}
-    {% for guide in guides %}
-    <li>
-      <p class="kicker">{{ guide.trade }}</p>
-      <h3><a href="{{ guide.url | relative_url }}">{{ guide.title }}</a></h3>
-      <p>{{ guide.description }}</p>
-      <p class="meta">Updated {{ guide.last_updated }}</p>
-    </li>
-    {% endfor %}
-  </ul>
+  {% assign guides = site.pages | where_exp: "item", "item.trade" | sort_natural: "title" %}
+  {% assign trades = guides | group_by: "trade" | sort_natural: "name" %}
+  {% for trade in trades %}
+  <section class="trade-group">
+    <h3>{{ trade.name }}</h3>
+    <ul class="guide-list">
+      {% for guide in trade.items %}
+      <li>
+        <h4><a href="{{ guide.url | relative_url }}">{{ guide.title }}</a></h4>
+        <p>{{ guide.description }}</p>
+        <p class="meta">Updated {{ guide.last_updated }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
 </article>

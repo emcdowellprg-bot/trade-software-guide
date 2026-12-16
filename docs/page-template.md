@@ -14,7 +14,9 @@ last_updated: YYYY-MM-DD
 ---
 ```
 
-`title` is the H1 and the browser title. `description` is the meta description and the text on the home-page card. `trade` is the label on the card. `last_updated` is the date the page, and especially the prices, were checked. Use an ISO date.
+`title` is the H1 and the browser title. `description` is the meta description and the text on the home-page card. `trade` is the home-page group and the label on the guide. `last_updated` is the date the page, and especially the prices, were checked. Use an ISO date.
+
+The guide layout adds a Related guides list under the page. It links to the other guides with the same `trade`. When a trade has only one guide, the list is the trades named in `_data/related_trades.yml`.
 
 ## Intent
 

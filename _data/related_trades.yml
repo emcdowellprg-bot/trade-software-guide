@@ -1,0 +1,21 @@
+# Used only when a trade has a single guide. The guide layout links to the
+# other guides in that trade first. This file is the fallback: each name is
+# a trade that already has a page, listed closest first.
+#
+# These three trades are mobile or route work. The owner quotes a job, books
+# the visit, and takes payment on site, and the guides compare the same kind
+# of field-service software (Jobber, Housecall Pro, and tools beside them).
+# Pressure washing already has two guides, so it is the shared neighbor.
+# Remove a trade from this file once it has a second guide.
+"Auto detailing":
+  - "Pressure washing"
+  - "Window cleaning"
+  - "Carpet cleaning"
+"Window cleaning":
+  - "Pressure washing"
+  - "Carpet cleaning"
+  - "Auto detailing"
+"Carpet cleaning":
+  - "Pressure washing"
+  - "Window cleaning"
+  - "Auto detailing"
