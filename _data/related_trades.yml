@@ -5,15 +5,11 @@
 # These trades are mobile or route work. The owner quotes a job, books
 # the visit, and takes payment on site, and the guides compare the same kind
 # of field-service software (Jobber, Housecall Pro, and tools beside them).
-# Pressure washing and window cleaning each have more than one guide, so
-# neither has a fallback row. They stay on the lists below because auto
-# detailing and carpet cleaning still have one guide each.
+# Pressure washing, window cleaning, and carpet cleaning each have more than
+# one guide, so none of those has a fallback row. They stay on the list below
+# because auto detailing still has one guide.
 # Remove a trade from this file once it has a second guide.
 "Auto detailing":
   - "Pressure washing"
   - "Window cleaning"
   - "Carpet cleaning"
-"Carpet cleaning":
-  - "Pressure washing"
-  - "Window cleaning"
-  - "Auto detailing"
