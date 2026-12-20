@@ -2,14 +2,15 @@
 # other guides in that trade first. This file is the fallback: each name is
 # a trade that already has a page, listed closest first.
 #
-# These trades are mobile or route work. The owner quotes a job, books
-# the visit, and takes payment on site, and the guides compare the same kind
-# of field-service software (Jobber, Housecall Pro, and tools beside them).
-# Pressure washing, window cleaning, and carpet cleaning each have more than
-# one guide, so none of those has a fallback row. They stay on the list below
-# because auto detailing still has one guide.
-# Remove a trade from this file once it has a second guide.
-"Auto detailing":
-  - "Pressure washing"
-  - "Window cleaning"
-  - "Carpet cleaning"
+# When a trade has two or more guides, the same-trade links take over and
+# that trade does not need a row here. Auto detailing now has a second
+# guide, so its fallback row was removed.
+#
+# Keep this file as an empty mapping when no trade needs a fallback.
+# Jekyll then loads site.data.related_trades as {}, and a lookup for a
+# trade with no row returns nil. The related-guides include skips the
+# fallback list when that lookup is empty.
+#
+# Add a row when you publish the first guide for a trade. Delete the row
+# once a second guide for that trade exists.
+{}
