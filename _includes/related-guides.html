@@ -14,7 +14,11 @@
   </ul>
 </section>
 {%- else -%}
-  {%- assign related_names = site.data.related_trades[page.trade] -%}
+  {%- assign related_map = site.data.related_trades | default: false -%}
+  {%- assign related_names = false -%}
+  {%- if related_map -%}
+    {%- assign related_names = related_map[page.trade] -%}
+  {%- endif -%}
   {%- assign link_count = 0 -%}
   {%- for trade_name in related_names -%}
     {%- assign chunk = all_guides | where: "trade", trade_name -%}
