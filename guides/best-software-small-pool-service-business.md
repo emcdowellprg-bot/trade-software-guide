@@ -8,7 +8,7 @@ last_updated: 2026-12-09
 
 A small pool service business is usually buying software for a week of pools that already repeat: the Tuesday route, the chemical readings at each stop, the service report the customer gets after the visit, a quote when a pump or filter fails, the invoice for the visit or for the month, and a card or bank payment that does not depend on chasing a check. This page compares [Skimmer](https://www.getskimmer.com/pricing), [Pool Brain](https://www.poolbrain.com/pricing/), [Pool Office Manager](https://poolofficemanager.com/pricing), [Jobber](https://www.getjobber.com/pricing/), [Housecall Pro](https://www.housecallpro.com/pricing/), and [FreshBooks](https://www.freshbooks.com/pricing) on that work for an owner-operator or a shop of about two to five people. It is a comparison of the vendors' pricing pages and help centers, checked on December 9, 2026. We have not run any of these products on a route.
 
-There is no Jobber-versus-Housecall-Pro guide for pool service on this site. Prices and plan gates for those two products are re-checked here.
+There is no Jobber-versus-Housecall-Pro guide for pool service on this site. Prices and plan gates for those two products are re-checked here. A shop that has narrowed the choice to Skimmer or Jobber should use the [Skimmer vs Jobber]({{ '/guides/skimmer-vs-jobber-pool-service/' | relative_url }}) guide, checked December 30, 2026.
 
 ## Who it's for
 
