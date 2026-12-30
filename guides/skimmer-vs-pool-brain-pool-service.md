@@ -8,7 +8,7 @@ last_updated: 2026-12-10
 
 An owner-operator, or a residential pool route with one to five technicians, is usually buying software for a week of pools that already repeat: the day's stops in order, the readings and the dose at each pool, the service email after the visit, a work order when a pump fails, the invoice for the month, and a card or bank charge that does not depend on chasing a check. This page compares [Skimmer](https://www.getskimmer.com/pricing) and [Pool Brain](https://www.poolbrain.com/pricing/) on that work. It is a comparison of the vendors' pricing pages and help centers, checked on December 10, 2026. We have not run either product on a route.
 
-A company that is also weighing Jobber, Housecall Pro, or Pool Office Manager should use the [best software for a small pool service business]({{ '/guides/best-software-small-pool-service-business/' | relative_url }}) guide. That page checked those products on December 9, 2026. This page stays with Skimmer and Pool Brain.
+A company that is also weighing Jobber, Housecall Pro, or Pool Office Manager should use the [best software for a small pool service business]({{ '/guides/best-software-small-pool-service-business/' | relative_url }}) guide. That page checked those products on December 9, 2026. A company that has narrowed the choice to Skimmer or Jobber should use the [Skimmer vs Jobber]({{ '/guides/skimmer-vs-jobber-pool-service/' | relative_url }}) guide, checked December 30, 2026. This page stays with Skimmer and Pool Brain.
 
 ## Who it's for
 
