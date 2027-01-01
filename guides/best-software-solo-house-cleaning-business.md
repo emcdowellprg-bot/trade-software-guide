@@ -3,7 +3,7 @@ layout: guide
 title: Best software for a solo house cleaning business
 description: Which of Square, ZenMaid, BookingKoala, Jobber, Housecall Pro, and FreshBooks fits a one-person residential cleaning business that schedules recurring clients, quotes, invoices, and takes payment. Prices checked November 22, 2026.
 trade: House cleaning
-last_updated: 2026-11-22
+last_updated: 2027-01-01
 ---
 
 A solo house cleaner is usually buying software for a week of houses that already repeat: the weekly or every-other-week clean, a first-clean or deep-clean quote, the invoice for that visit or for the month, and a card or bank payment that does not depend on chasing a check. This page compares [Square](https://squareup.com/us/en/appointments/pricing), [ZenMaid](https://get.zenmaid.com/pricing), [BookingKoala](https://www.bookingkoala.com/pricing/), [Jobber](https://www.getjobber.com/pricing/), [Housecall Pro](https://www.housecallpro.com/pricing/), and [FreshBooks](https://www.freshbooks.com/pricing) on that work. It is a comparison of the vendors' pricing pages and help centers, checked on November 22, 2026. We have not run any of these products on a job.
@@ -429,7 +429,7 @@ The $35 additional-user price is printed on the MAX card. Basic and Essentials d
 
 ### FreshBooks
 
-The pricing page lists a regular monthly price and a yearly price that is 10% under twelve times that monthly price. A campaign on the pricing page, the day this guide was checked, offers 90% off for four months. Budget the regular price. The four-month price is the promotion.
+The pricing page lists a regular monthly price and a yearly price that is 10% under twelve times that monthly price. A campaign on the pricing page, the day this guide was checked, offered 90% off for four months. That 90% campaign is no longer the offer on FreshBooks' pricing page. Budget the regular price.
 
 <div class="table-scroll">
 <table>
@@ -439,7 +439,7 @@ The pricing page lists a regular monthly price and a yearly price that is 10% un
       <th>Billable clients</th>
       <th>Monthly</th>
       <th>Yearly</th>
-      <th>Monthly during the 4-month promotion</th>
+      <th>Monthly during the ended 4-month promotion</th>
     </tr>
   </thead>
   <tbody>
@@ -502,7 +502,7 @@ Build the repeat clean in the shape the product stores. In Jobber, create a recu
 
 Count the card rate you will actually pay. A card tapped on the phone is Square's 2.6% + 15¢ on Free, Jobber's 2.7% + 30¢, or Housecall Pro's 2.59% plus $5 in a month that phone takes one of those payments. A card the customer pays on an invoice link is Square's 3.3% + 30¢, Jobber's 2.9% + 30¢, Housecall Pro's 2.99%, or FreshBooks' 2.9% + $0.30 for a standard consumer card. A saved card charged by the business is the rate to check before you turn on automatic billing: Square publishes 3.5% + 15¢, Housecall Pro publishes 3.49%, and FreshBooks publishes 3.5% + $0.30 for card AutoPay and for the virtual terminal. Jobber's pricing page points at the published card rate and does not list a second one. ZenMaid and BookingKoala do not publish a rate. Theirs is the Stripe, Square, or other processor account you connect. American Express and business cards are called out at the higher rate by Housecall Pro and by FreshBooks. Square and Jobber's pricing table each show one card rate.
 
-Jobber's $29 and $99 prices are a one-year term. The no-commitment prices are $49 and $139. Housecall Pro's $59 Basic price is the annual figure on the card. The month-to-month figure next to it is $79, and the FAQ says there is no long-term contract. ZenMaid's $19 and BookingKoala's $27 are the month-to-month prices those pages print. FreshBooks' $464.40 is the yearly Plus price, against $43 paid each month. The 90% and 50% offers are promotions. Budget the regular price.
+Jobber's $29 and $99 prices are a one-year term. The no-commitment prices are $49 and $139. Housecall Pro's $59 Basic price is the annual figure on the card. The month-to-month figure next to it is $79, and the FAQ says there is no long-term contract. ZenMaid's $19 and BookingKoala's $27 are the month-to-month prices those pages print. FreshBooks' $464.40 is the yearly Plus price, against $43 paid each month. Housecall Pro's 50% offer is a promotion. FreshBooks' 90% campaign was a promotion that is no longer on the pricing page. Budget the regular price.
 
 There is no cleaning package that moves Housecall Pro's MAX tools onto a cheaper card. Memberships and the visual proposal stay on MAX. QuickBooks stays on Essentials. Jobber's Wisetack article excludes residential and commercial cleaning, so a financing offer on the quote is not a reason to pick Jobber for this trade.
 

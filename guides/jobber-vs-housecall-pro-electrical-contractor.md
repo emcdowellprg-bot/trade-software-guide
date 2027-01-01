@@ -3,7 +3,7 @@ layout: guide
 title: Jobber vs Housecall Pro for a small electrical contractor
 description: Which fits an electrical shop of 1–5, Jobber or Housecall Pro. Flat-rate price books, multi-visit jobs, service agreements, inspection notes, and prices checked November 27, 2026.
 trade: Electrical
-last_updated: 2026-11-27
+last_updated: 2027-01-01
 ---
 
 A small electrical contractor is usually buying software for a week that mixes a no-power call, a panel or EV-charger quote with a couple of options, a rewire or panel job that takes more than one visit and a deposit, and an inspection agreement that should bill itself. The same week may need a price book, a permit fee on the quote, and a place to keep the inspection note. This page compares [Jobber](https://www.getjobber.com/pricing/) and [Housecall Pro's electrical package](https://www.housecallpro.com/industries/electrical-contractor-software/) on that work for an owner-operator or a shop of up to about five. It is a comparison of the vendors' pricing pages and help centers, checked on November 27, 2026. We have not run either product on a job.
@@ -18,7 +18,7 @@ Jobber Plus and Housecall Pro electrical MAX are in the pricing section so the a
 
 ## Quick answer
 
-Prices below are the ones to budget. The pricing section has the date, the billing term, and the page each number came from. Jobber is also running a new-customer discount through November 30, 2026. Budget the regular price. The discount is in the pricing section.
+Prices below are the ones to budget. The pricing section has the date, the billing term, and the page each number came from. Jobber ran a new-customer discount through November 30, 2026. That offer ended November 30, 2026. Budget the regular price. The ended discount is in the pricing section.
 
 **One login.** [Jobber Core](https://help.getjobber.com/en/articles/the-core-plan/) is the one-person plan: **$29 per month billed annually**, or **$49 month-to-month**. Core includes the calendar, online booking, quotes, invoices, recurring jobs, and card payments. A one-off job can hold up to 20 visits, and payment schedules are on every plan. Wisetack financing, at 3.9% to the contractor, can sit on a one-off residential quote if Wisetack approves the company. The Core article says optional line items and on-my-way texts are not on Core. Checklists are Connect, Grow, and Plus. Job costing, markups, and optional line items are named on Grow. QuickBooks Online is named on Connect. Automatic charging of a saved card is on Connect, Grow, and Plus.
 
@@ -294,9 +294,9 @@ The packs below are the 1-user and 5-user packs, which cover a shop of up to fiv
 </table>
 </div>
 
-Plus is the tier with the included Receptionist, image markup, crew scheduling, the marketing suite, a pipeline, profit alerts, and premium support. The plan finder on the same page lists a promotional annual figure, not these regular prices. The page footnote says the prices it is displaying are annual prepaid, that other billing options are in the FAQ, and that a promotional offer applies only to new customers who subscribe before November 30, 2026 at 11:59 p.m. PT.
+Plus is the tier with the included Receptionist, image markup, crew scheduling, the marketing suite, a pipeline, profit alerts, and premium support. On the check used for this guide, the plan finder on the same page listed a promotional annual figure, not these regular prices. The page footnote said the prices it was displaying were annual prepaid, that other billing options were in the FAQ, and that a promotional offer applied only to new customers who subscribed before November 30, 2026 at 11:59 p.m. PT. That offer ended November 30, 2026.
 
-The intro prices on the cards, for the packs in the table, are separate from the regular price:
+The intro prices that were on the cards, for the packs in the table, ended November 30, 2026 and are separate from the regular price:
 
 - Core, one user: $30 for 3 months, then $49 month-to-month. On the 1-year monthly term, $20 for 3 months, then $39. On the annual card, $21 for 12 months, then $29.
 - Connect, five users: $120 for 3 months, then $199 month-to-month. On the 1-year monthly term, $85 for 3 months, then $169. On the annual card, $105 for 12 months, then $149.
@@ -405,7 +405,7 @@ Jobber's route reorder is an admin action on the website, for anytime visits. It
 
 QuickBooks will drift if the same customers are edited in both products. Jobber's current Online sync is one way, out of Jobber, and Jobber says that version is still reaching select accounts. Jobber's FAQ says Desktop does not sync. Housecall Pro's Online article also describes a feed that typically runs one way, into QuickBooks, with a manual push when an invoice changes. Estimates do not sync from Housecall Pro. The Housecall Pro article read here does not cover Desktop.
 
-Jobber's $29 and $149 prices, for one Core user and for five Connect users, are a one-year term when they are the annual figures. The no-commitment prices are $49 and $199. The new-customer discount on the pricing page runs through November 30, 2026. Housecall Pro's $79 and $299 figures are the filled-in monthly prices. The 50% offer is three months. The annual fields were `$XX`.
+Jobber's $29 and $149 prices, for one Core user and for five Connect users, are a one-year term when they are the annual figures. The no-commitment prices are $49 and $199. Jobber ran a new-customer discount that ended November 30, 2026. Housecall Pro's $79 and $299 figures are the filled-in monthly prices. The 50% offer is three months. The annual fields were `$XX`.
 
 Both sites lead with results: hours saved, revenue growth, app-store ratings. Those are the vendors' figures. Nothing on this page comes from our using either app on a job.
 
@@ -441,7 +441,7 @@ Vendor pages only. Checked November 27, 2026. No affiliate links.
 
 **Jobber**
 
-- [Pricing, plan features, card rates, user definition, the trial, and the new-customer offer](https://www.getjobber.com/pricing/)
+- [Pricing, plan features, card rates, user definition, the trial, and the ended new-customer offer](https://www.getjobber.com/pricing/)
 - [Electrical product page](https://www.getjobber.com/industries/electrical-contractor-software/)
 - [The Core plan](https://help.getjobber.com/en/articles/the-core-plan/), updated November 18, 2026
 - [The Connect plan](https://help.getjobber.com/en/articles/the-connect-plan/), updated November 18, 2026

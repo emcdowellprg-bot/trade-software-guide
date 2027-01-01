@@ -3,7 +3,7 @@ layout: guide
 title: Best software for a small window cleaning business
 description: Which of Jobber, Housecall Pro, Squeegee, Workiz, Markate, GorillaDesk, and FreshBooks fits a residential or storefront window cleaning business of 1–5 people. Routes, quotes, reminders, payments, and prices checked December 14, 2026.
 trade: Window cleaning
-last_updated: 2026-12-14
+last_updated: 2027-01-01
 ---
 
 A small window cleaning business is usually buying software for a week of houses and storefronts: the quote for the panes, the screens, and the gutters, the route that should already hold next month's stops, the reminder so someone is home, the invoice, and the card or bank payment that does not wait for a second trip to the office. The same stop often includes a gutter clean or a pressure wash. This page compares [Jobber](https://www.getjobber.com/pricing/), [Housecall Pro](https://www.housecallpro.com/pricing/), [Squeegee](https://squeeg.ee/pricing), [Workiz](https://www.workiz.com/pricing-plans/), [Markate](https://www.markate.com/pricing), [GorillaDesk](https://gorilladesk.com/pricing/), and [FreshBooks](https://www.freshbooks.com/pricing) on that work for an owner-operator or a company of up to about five people. It is a comparison of the vendors' pricing pages and help centers, checked on December 14, 2026. We have not run any of these products on a route.
@@ -399,7 +399,7 @@ No US dollar column was on the page. The trial article says 30 days, all feature
 
 ### Workiz
 
-No subscription dollar is published. Standard, Pro, and Ultimate each say Request pricing. A banner on the pricing page, checked December 14, 2026, offers 90% off the first three months for new accounts that subscribe by December 24, 2026. The sales rep applies that discount to the plan, not to add-ons. The regular price is not on the page, so the discount cannot be turned into a dollar to budget.
+No subscription dollar is published. Standard, Pro, and Ultimate each say Request pricing. A banner on the pricing page, checked December 14, 2026, offered 90% off the first three months for new accounts that subscribed by December 24, 2026. That Workiz offer ended December 24, 2026. The sales rep applied that discount to the plan, not to add-ons. The regular price is not on the page, so the discount cannot be turned into a dollar to budget.
 
 The pricing FAQ says a 7-day trial needs no credit card, that annual billing saves $400 or more, and that annual plans are billed at purchase. The billing FAQ, updated April 1, 2026, says every plan is an annual contract and that payment can be monthly or annual. The seat price is on the account's billing page, not on the public pricing page.
 
@@ -674,7 +674,7 @@ Vendor pages only. Checked December 14, 2026, except where a help article's own 
 - **Whether a US Squeegee account is charged 20% VAT, and whether Core's automatic payment is GoCardless only.** The price objects add 20% tax. The page does not say a US business is exempt. The which-plan page says Core includes payments including GoCardless and that Advanced adds Stripe card payments. The pricing-page feature data marks "take payments automatically" on Core as well. No card rate and no US dollar price were published.
 - **Squeegee's contract, cancellation refund, and QuickBooks.** The trial article says 30 days and no credit card. The pages checked do not state a minimum term. QuickBooks is not on the feature list. HMRC VAT returns are Ultimate and Infinite.
 - **Squeegee's Infinite credit allowance.** The Ultimate and Advanced price descriptions include 150 free credits per user per month. The Infinite price description also says 150 free credits per user per month. The which-plan page says Infinite includes 150 free tokens per account every month.
-- **Workiz's subscription price, seat count, and card rate.** Standard, Pro, and Ultimate say Request pricing. The 90% discount for three months, through December 24, 2026, has no regular price beside it. The billing FAQ says seats have a price and does not print it. The Pay FAQ does not print a card percentage. ACH is 1%.
+- **Workiz's subscription price, seat count, and card rate.** Standard, Pro, and Ultimate say Request pricing. The ended 90% discount for three months, through December 24, 2026, had no regular price beside it. The billing FAQ says seats have a price and does not print it. The Pay FAQ does not print a card percentage. ACH is 1%.
 - **Whether Workiz service plans are included on Ultimate or sold as a separate add-on.** The Ultimate card lists service plans. The October 6, 2026 FAQ calls Service Plans an add-on enabled from the Feature Center and does not print a price or name Ultimate.
 - **Which Workiz plan includes recurring jobs, on-my-way texts, online booking, and the mobile app.** Those rows are on the compare table. The December 14 extract did not show the checkmarks. The window FAQ describes the app and on-my-way messages and does not name a plan.
 - **Whether Workiz QuickBooks sync is one way, and whether it includes Desktop.** The window FAQ says invoices, customers, and payments sync. It does not say Online or Desktop.

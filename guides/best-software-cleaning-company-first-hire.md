@@ -3,7 +3,7 @@ layout: guide
 title: Best software for a cleaning company hiring its first cleaner
 description: Which of ZenMaid, BookingKoala, Jobber, Housecall Pro, and FreshBooks fits a residential cleaning owner adding a first employee or 1099 cleaner. The second login, the cleaner app, checklists, clock-in, pay, and the 1-to-2 price. Prices checked November 26, 2026.
 trade: House cleaning
-last_updated: 2026-11-26
+last_updated: 2027-01-01
 ---
 
 A cleaning owner hiring a first cleaner is buying software for a week that used to fit on one phone: the Tuesday house, the every-other-week house, and now a second person who has to see that list, mark the rooms, clock the visit, and get paid either as an employee or as a 1099. This page compares [ZenMaid](https://get.zenmaid.com/pricing), [BookingKoala](https://www.bookingkoala.com/pricing/), [Jobber](https://www.getjobber.com/pricing/), [Housecall Pro](https://www.housecallpro.com/pricing/), and [FreshBooks](https://www.freshbooks.com/pricing) on that step, from one login to two. It is a comparison of the vendors' pricing pages and help centers, checked on November 26, 2026. We have not run any of these products on a house.
@@ -20,7 +20,7 @@ It is not a commercial janitorial system. It is not a crew of several people on 
 
 ## Quick answer
 
-Prices below are the ones to budget. The pricing section has the date, the billing term, and the page each number came from. Jobber's card also shows a new-customer promotion for subscriptions started before November 30, 2026 at 11:59 p.m. PT. Housecall Pro prints 50% off for three months against the month-to-month price. FreshBooks prints 90% off for four months, and four free months of its payroll add-on. Budget the regular price. The promotions are printed separately in the pricing section.
+Prices below are the ones to budget. The pricing section has the date, the billing term, and the page each number came from. Jobber ran a new-customer promotion for subscriptions started before November 30, 2026 at 11:59 p.m. PT. That Jobber offer ended November 30, 2026. Housecall Pro prints 50% off for three months against the month-to-month price. FreshBooks ran a 90% off for four months campaign, and four free months of its payroll add-on. Budget the regular price. The promotions are printed separately in the pricing section.
 
 **A checklist, a clock-in point, and a pay number you can take to the bank or to a payroll service.** [ZenMaid Pro](https://get.zenmaid.com/pricing) is **$39 per month**. The owner profile is included. The [cost article](https://zenmaid.com/answers/en/articles/2423512-how-much-does-zenmaid-cost), dated June 4, 2026, prices each added cleaner, contractor, or office manager at **$14 per month** on Pro. An owner plus one cleaner is $39 + $14 = **$53** if that rate still applies. That total is arithmetic from the cost article. The pricing page fetched on November 26, 2026 prints $39 and a team-size control, and it does not print $14. Pro lists digital checklists, the mobile app with cleaner GPS, and payroll. The payroll article calculates hourly pay, a percentage of the original visit price, or a flat rate, then exports or emails the summary. It does not describe a direct deposit or a tax filing. Starter is **$19**, plus **$4** for a cleaner profile in that same article, and Starter's card does not list checklists, GPS, or payroll.
 
@@ -269,7 +269,7 @@ The page does not show a separate annual price. The FAQ says there is no contrac
 
 Jobber's pricing page defines a user as anyone who opens the account, in the office or in the field, to view or manage the schedule. The same page says additional users are $29 per month. The Core help article says Core supports one user, so this table treats Core as one login. See unverified claims.
 
-The packs below are the one-user packs a company of two would start from, plus the five-user Connect pack, which is the next printed bundle. The order in each price cell is the regular price: month-to-month, then monthly billing on a 1-year term, then annual prepay. The introductory prices are in the next table.
+The packs below are the one-user packs a company of two would start from, plus the five-user Connect pack, which is the next printed bundle. The order in each price cell is the regular price: month-to-month, then monthly billing on a 1-year term, then annual prepay. The ended introductory prices are in the next table.
 
 <div class="table-scroll">
 <table>
@@ -315,7 +315,7 @@ The packs below are the one-user packs a company of two would start from, plus t
 </table>
 </div>
 
-The regular prices are the "then" figures on the card. The card also prints a lower introductory figure for new customers who subscribe before November 30, 2026 at 11:59 p.m. PT. On month-to-month and on the 1-year monthly term, the lower figure lasts three months. On the annual option, the card says the lower figure lasts 12 months. The page says the offer may vary by billing option and is for new customers only. The $29 additional-user line is not shown inside that discount.
+The regular prices are the "then" figures on the card. On the check used for this guide, the card also printed a lower introductory figure for new customers who subscribed before November 30, 2026 at 11:59 p.m. PT. On month-to-month and on the 1-year monthly term, the lower figure lasted three months. On the annual option, the card said the lower figure lasted 12 months. The page said the offer may vary by billing option and was for new customers only. That offer ended November 30, 2026. The $29 additional-user line was not shown inside that discount.
 
 <div class="table-scroll">
 <table>
@@ -323,9 +323,9 @@ The regular prices are the "then" figures on the card. The card also prints a lo
     <tr>
       <th>Plan</th>
       <th>Users</th>
-      <th>Intro, month-to-month, for 3 months</th>
-      <th>Intro, 1-year monthly, for 3 months</th>
-      <th>Intro, billed annually, for 12 months</th>
+      <th>Ended intro, month-to-month, for 3 months</th>
+      <th>Ended intro, 1-year monthly, for 3 months</th>
+      <th>Ended intro, billed annually, for 12 months</th>
     </tr>
   </thead>
   <tbody>
@@ -414,7 +414,7 @@ Housecall Pro Payroll's price is not in this table. The pricing page lists Payro
 
 ### FreshBooks
 
-The pricing page lists a regular monthly price and a campaign, the day this guide was checked, of 90% off for four months. The same banner says FreshBooks Payroll can be added free for four months, and it calls that a $160 savings, which is four times the $40 base. Budget the regular price. The four-month price is the promotion.
+The pricing page lists a regular monthly price. A campaign on the day this guide was checked offered 90% off for four months. The same banner said FreshBooks Payroll could be added free for four months, and it called that a $160 savings, which is four times the $40 base. That 90% campaign is no longer the offer on FreshBooks' pricing page. Budget the regular price.
 
 <div class="table-scroll">
 <table>
@@ -423,7 +423,7 @@ The pricing page lists a regular monthly price and a campaign, the day this guid
       <th>Plan</th>
       <th>Billable clients</th>
       <th>Monthly</th>
-      <th>Monthly during the 4-month promotion</th>
+      <th>Monthly during the ended 4-month promotion</th>
       <th>One invited team member</th>
     </tr>
   </thead>
@@ -483,7 +483,7 @@ A clock-in is not the same thing as a live map. ZenMaid's app article records a 
 
 Match the pay type to the product before you pick the product for the tax form. A percentage of the visit is in the ZenMaid payroll article and in the BookingKoala provider-pay article. It is not what Jobber syncs to Gusto, and it is not what Housecall Pro syncs to Gusto. Those two syncs are hourly employees. A 1099 cleaner is a supported label on Housecall Pro's payroll FAQ and on FreshBooks' September 18, 2026 payroll article. ZenMaid charges the same profile price for a cleaner employee and a cleaner contractor. BookingKoala's reimbursement setting uses the 1099 and W-2 labels and does not describe filing either form.
 
-Jobber's $99 Connect price is a one-year term. The no-commitment price is $139, and the second user is a further $29 on the card. Housecall Pro's $149 Essentials price is the annual figure. The month-to-month figure is $189, and the FAQ says there is no long-term contract. ZenMaid's $39 and BookingKoala's $27 are the month-to-month prices those pages print. FreshBooks' $43 is the regular monthly Plus price. The 90% and 50% offers, and Jobber's lower introductory column, are promotions. Budget the regular price.
+Jobber's $99 Connect price is a one-year term. The no-commitment price is $139, and the second user is a further $29 on the card. Housecall Pro's $149 Essentials price is the annual figure. The month-to-month figure is $189, and the FAQ says there is no long-term contract. ZenMaid's $39 and BookingKoala's $27 are the month-to-month prices those pages print. FreshBooks' $43 is the regular monthly Plus price. Housecall Pro's 50% offer is a promotion. FreshBooks' 90% campaign and Jobber's lower introductory column were promotions that have ended. Budget the regular price.
 
 The cleaning and home-service pages lead with results: hours saved, revenue growth, and counts of pros. Those are the vendors' aggregates. Nothing on this page comes from our using any of these apps on a house.
 

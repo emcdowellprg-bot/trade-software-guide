@@ -3,7 +3,7 @@ layout: guide
 title: Best software for a small painting contractor
 description: Which of Jobber, Housecall Pro, PaintScout, Estimate Rocket, DripJobs, and Joist fits a residential painting company from a solo owner to about 10 painters. Estimating, quotes, scheduling, deposits, change orders, payments, and prices checked December 30, 2026.
 trade: Painting
-last_updated: 2026-12-30
+last_updated: 2027-01-01
 ---
 
 A residential painting company is usually buying software for a week of walkthroughs and multi-day jobs: measure the rooms, price the walls, trim, and ceilings, send a quote the homeowner can approve, take a deposit before the paint is ordered, put the crew on the calendar, write a change order when the scope grows, and collect the balance online. This page compares [Jobber](https://www.getjobber.com/pricing/), [Housecall Pro](https://www.housecallpro.com/pricing/), [PaintScout](https://www.paintscout.com/pricing), [Estimate Rocket](https://www.estimaterocket.com/pricing), [DripJobs](https://dripjobs.com/pricing), and [Joist](https://www.joist.com/pricing/) on that work for a solo owner or a company of up to about 10 painters. It is a comparison of the vendors' pricing pages and help centers, checked on December 30, 2026. We have not run any of these products on a job.
@@ -20,9 +20,9 @@ Joist's [teams article](https://support.joistapp.com/en/articles/9212990-is-jois
 
 ## Quick answer
 
-Prices below are the ones to budget. The pricing section has the date, the billing term, and the page each number came from. Jobber's pricing page, checked December 30, 2026, shows a new-customer promotion that ends December 31, 2026. Housecall Pro's cards show 50% off for three months. Estimate Rocket's cards show 50% off for three months after a 30-day trial, and the offer ends December 31, 2026. Joist's Run card is labeled an introductory 30% off. Budget the regular price. The discounts are in the pricing section.
+Prices below are the ones to budget. The pricing section has the date, the billing term, and the page each number came from. Jobber ran a year-end new-customer discount that ended December 31, 2026. Housecall Pro's cards show 50% off for three months. Estimate Rocket ran a 50% off for three months discount after a 30-day trial that ended December 31, 2026. Joist's Run card is labeled an introductory 30% off. Budget the regular price. The discounts are in the pricing section.
 
-**One login, a calendar, a quote, a deposit, and an invoice.** [Jobber Core](https://help.getjobber.com/en/articles/the-core-plan/), updated December 11, 2026, is the one-person plan. With annual billing selected on December 30, 2026, the card prints **$29 per month** after a promotional **$22 per month for 12 months**, and it also prints **$49 per month**. The page says the displayed price is annual prepaid. Core includes the calendar, online booking, quotes, invoices, and card payments. [Deposits on quotes](https://help.getjobber.com/en/articles/deposits-on-quotes/), updated December 21, 2026, and [payment schedules](https://help.getjobber.com/en/articles/progress-invoicing/), updated December 2, 2026, are documented without a Core exclusion. The payment-schedule article says the feature is on all plans. Optional line items are not on Core. Those are Grow and Plus. Job costing is on Grow. Crew scheduling, grouping teammates into a crew and assigning the crew in one action, is Plus.
+**One login, a calendar, a quote, a deposit, and an invoice.** [Jobber Core](https://help.getjobber.com/en/articles/the-core-plan/), updated December 11, 2026, is the one-person plan. With annual billing selected on December 30, 2026, the card printed **$29 per month** after a promotional **$22 per month for 12 months**, and it also printed **$49 per month**. That year-end new-customer discount ended December 31, 2026. The page says the displayed price is annual prepaid. Core includes the calendar, online booking, quotes, invoices, and card payments. [Deposits on quotes](https://help.getjobber.com/en/articles/deposits-on-quotes/), updated December 21, 2026, and [payment schedules](https://help.getjobber.com/en/articles/progress-invoicing/), updated December 2, 2026, are documented without a Core exclusion. The payment-schedule article says the feature is on all plans. Optional line items are not on Core. Those are Grow and Plus. Job costing is on Grow. Crew scheduling, grouping teammates into a crew and assigning the crew in one action, is Plus.
 
 **The same person, with a price book, job costing, and review requests on the entry plan.** Housecall Pro Basic is **$59 per month billed annually**, or **$79 month-to-month**, with **$39.50 for the first three months** printed against the $79. Basic is one user. The card lists scheduling, estimates, a price book, job costing, review management, and payments. [Deposits on estimates](https://help.housecallpro.com/en/articles/12151673-collect-deposits-on-estimates), dated July 13, 2026, do not name a plan. The visual good-better-best proposal is on MAX. Measurement-based painting estimates are documented only for Sherwin-Williams partner accounts.
 
@@ -34,7 +34,7 @@ Prices below are the ones to budget. The pricing section has the date, the billi
 
 **Quotes, deposits, and invoices from the phone, and nobody else logs in.** [Joist Pro](https://www.joist.com/pricing/) is the unlimited-document plan. The monthly card strikes **$17** and displays **$12.75**. The annual card strikes **$17** and displays **$14.17**. Change orders are Elite: the monthly card strikes **$32** and displays **$24**. Scheduling visits is Joist Run, which the card labels an introductory 30% off: it strikes **$100** and displays **$70**. The [painting page](https://www.joist.com/painting-business-software/) says Joist is not built for production-rate estimating.
 
-**Two to five people, each with the app.** Jobber Core is one user. [Connect](https://help.getjobber.com/en/articles/the-connect-plan/), updated December 18, 2026, supports up to five users. One Connect user on the December 30 pricing page is **$99 per month billed annually** after a promotional **$75**, with **$139** also printed. The [comparison page](https://www.getjobber.com/comparison/jobber-vs-housecall-pro/) says Connect for 2 to 15 users starts at **$149 billed annually**, and Grow for 2 to 15 users starts at **$229 billed annually**. That page says prices were last verified in August 2026. Housecall Pro Essentials is **$149 billed annually** or **$189 month-to-month**, with five users included. Estimate Rocket Launch includes 3 full users at $139. Accelerate is **$259 per month** and includes 7 full users.
+**Two to five people, each with the app.** Jobber Core is one user. [Connect](https://help.getjobber.com/en/articles/the-connect-plan/), updated December 18, 2026, supports up to five users. One Connect user on the December 30 pricing page was **$99 per month billed annually** after a promotional **$75**, with **$139** also printed. That year-end new-customer discount ended December 31, 2026. The [comparison page](https://www.getjobber.com/comparison/jobber-vs-housecall-pro/) says Connect for 2 to 15 users starts at **$149 billed annually**, and Grow for 2 to 15 users starts at **$229 billed annually**. That page says prices were last verified in August 2026. Housecall Pro Essentials is **$149 billed annually** or **$189 month-to-month**, with five users included. Estimate Rocket Launch includes 3 full users at $139. Accelerate is **$259 per month** and includes 7 full users.
 
 **About ten people.** Jobber's [Plus pricing page](https://www.getjobber.com/plus/pricing/) lists Plus at **$399 billed annually** for 5 users, **$449** for 10 users, and **$529** for 15 users. Grow supports up to 10 users in the Grow article. The December 30 one-user pricing view did not print the 10-user Grow card. Housecall Pro does not print a 10-user card. MAX includes 8 users, then **$35** each. Estimate Rocket's third card is **$359 per month** and includes 15 full users. PaintScout Sales for 10 estimators is 10 times the Sales seat, plus Operations if the crew needs the calendar. That product is arithmetic from the per-user price.
 
@@ -238,7 +238,7 @@ The [painting page](https://www.jobnimbus.com/industries/painting-software) desc
 
 The Grow article says a user is anyone who logs in on the website or in the app. Core is one user. Connect supports up to five. Grow supports up to ten. The pricing FAQ says an extra user is $29 per month.
 
-With annual billing selected, each one-user card prints a promotional monthly figure, the list annual figure it returns to after 12 months, and a higher monthly figure. The page says the promotional savings are measured against the monthly no-commitment list price. The offer is for new customers who subscribe before December 31, 2026, at 11:59 p.m. PT. Budget the list price. The promotion is a first-year price.
+With annual billing selected on December 30, 2026, each one-user card printed a promotional monthly figure, the list annual figure it returned to after 12 months, and a higher monthly figure. The page said the promotional savings were measured against the monthly no-commitment list price. The offer was for new customers who subscribed before December 31, 2026, at 11:59 p.m. PT. Jobber ran that year-end new-customer discount, and it ended December 31, 2026. Budget the list price.
 
 <div class="table-scroll">
 <table>
@@ -247,7 +247,7 @@ With annual billing selected, each one-user card prints a promotional monthly fi
       <th>Plan</th>
       <th>Users on the December 30 view</th>
       <th>Monthly figure also printed</th>
-      <th>Promotional annual, first 12 months</th>
+      <th>Ended promotional annual, first 12 months</th>
       <th>List price after 12 months, billed annually</th>
     </tr>
   </thead>
@@ -368,7 +368,7 @@ One estimator on Sales plus Operations is $119 + $99 = $218 per month, or $99 + 
 
 ### Estimate Rocket
 
-The regular prices are the ones to budget. The cards show 50% off for three months after the 30-day trial: Launch $69.50 against $139, Accelerate $129.50 against $259, and the third card $179.50 against $359. The offer ends December 31, 2026. The third card's plan name did not appear in the December 30 extract. See unverified claims.
+The regular prices are the ones to budget. On the December 30, 2026 check, the cards showed 50% off for three months after the 30-day trial: Launch $69.50 against $139, Accelerate $129.50 against $259, and the third card $179.50 against $359. Estimate Rocket ran that discount, and it ended December 31, 2026. The third card's plan name did not appear in the December 30 extract. See unverified claims.
 
 <div class="table-scroll">
 <table>
@@ -407,7 +407,7 @@ The regular prices are the ones to budget. The cards show 50% off for three mont
 </table>
 </div>
 
-A company of 4 full users on Launch is $139 + $79 = $218 per month. That sum is arithmetic. The pricing page does not say whether the 50% offer also changes the extra-user price. The advanced setup package is $1,595, or $995 for a limited time. The page does not give that setup discount an end date.
+A company of 4 full users on Launch is $139 + $79 = $218 per month. That sum is arithmetic. The December 30 pricing page did not say whether the ended 50% offer also changed the extra-user price. The advanced setup package is $1,595, or $995 for a limited time. The page does not give that setup discount an end date.
 
 ### DripJobs
 
@@ -541,7 +541,7 @@ Change orders are a named feature on some products and a line-item edit on other
 
 Count the card rate you will actually pay. A card the customer pays on a Jobber invoice is 2.9% + 30¢. The same method on Housecall Pro is 2.99%. Joist is 3.49% + $0.49. PaintScout Payments is 3.15%, or about 3.4% if you stay on Stripe. Estimate Rocket's help article prints 3.4%. DripJobs says Stripe's typical card rate is 2.9% + 30¢ and does not print the ACH rate. A large painting invoice is where the ACH cap matters: PaintScout Payments caps ACH at $25, Joist at $15, and JobNimbus at $50. Jobber and Housecall Pro publish ACH at 1% and do not print a cap on the pages checked.
 
-Jobber's $22, $75, and $112 figures are a new-customer promotion for 12 months, and the offer ends December 31, 2026. The list prices to budget are $29, $99, and $149. Housecall Pro's $39.50 Basic price is 50% off for three months. Estimate Rocket's $69.50 Launch price is 50% off for three months, and that offer also ends December 31, 2026. Joist's $70 Run price is labeled introductory. The price to budget is the regular price.
+Jobber's $22, $75, and $112 figures were a new-customer promotion for 12 months, and that offer ended December 31, 2026. The list prices to budget are $29, $99, and $149. Housecall Pro's $39.50 Basic price is 50% off for three months. Estimate Rocket's $69.50 Launch price was 50% off for three months, and that offer also ended December 31, 2026. Joist's $70 Run price is labeled introductory. The price to budget is the regular price.
 
 The vendor pages lead with results: hours saved, close rates, and customer quotes. Those are the vendors' figures. Nothing on this page comes from our using any of these products on a job.
 
@@ -549,7 +549,7 @@ The vendor pages lead with results: hours saved, close rates, and customer quote
 
 **I paint houses myself. What should I buy if I need a quote, a deposit, and an invoice?**
 
-Joist Pro, if one login is enough and the estimate can be line items: the monthly card strikes $17 and displays $12.75. Elite, if the customer has to sign a change order: the monthly card strikes $32 and displays $24. Jobber Core, if the day has to live on a calendar: $29 per month billed annually on the card checked December 30, 2026, which also prints $49 and a promotional $22 for 12 months. Core includes quotes, deposits, payment schedules, invoices, and card payments. It does not include optional line items. Housecall Pro Basic is $59 billed annually or $79 month-to-month for one user. DripJobs Pro is $97 month-to-month for one admin user, and production rates are another $99.
+Joist Pro, if one login is enough and the estimate can be line items: the monthly card strikes $17 and displays $12.75. Elite, if the customer has to sign a change order: the monthly card strikes $32 and displays $24. Jobber Core, if the day has to live on a calendar: $29 per month billed annually on the card checked December 30, 2026, which also printed $49 and a promotional $22 for 12 months. That year-end discount ended December 31, 2026. Core includes quotes, deposits, payment schedules, invoices, and card payments. It does not include optional line items. Housecall Pro Basic is $59 billed annually or $79 month-to-month for one user. DripJobs Pro is $97 month-to-month for one admin user, and production rates are another $99.
 
 **I price by the room. Which products calculate the estimate from measurements?**
 
@@ -577,7 +577,7 @@ Vendor pages only. Checked December 30, 2026, except where a page itself dates a
 
 **Jobber**
 
-- [Pricing, one-user annual cards, the December 31 promotion, card rates, and the trial FAQ](https://www.getjobber.com/pricing/)
+- [Pricing, one-user annual cards, the ended December 31 promotion, card rates, and the trial FAQ](https://www.getjobber.com/pricing/)
 - [Plus pricing, 5-, 10-, and 15-user annual packs](https://www.getjobber.com/plus/pricing/)
 - [FAQ, annual starting prices and the trial, updated December 21, 2026](https://www.getjobber.com/faq/)
 - [Jobber vs Housecall Pro comparison, team starting prices, last verified August 2026](https://www.getjobber.com/comparison/jobber-vs-housecall-pro/)
@@ -631,7 +631,7 @@ Vendor pages only. Checked December 30, 2026, except where a page itself dates a
 
 **Estimate Rocket**
 
-- [Pricing, Launch, Accelerate, the third card, the 50% offer, and the 90-day refund](https://www.estimaterocket.com/pricing)
+- [Pricing, Launch, Accelerate, the third card, the ended 50% offer, and the 90-day refund](https://www.estimaterocket.com/pricing)
 - [Painting page](https://www.estimaterocket.com/painting)
 - [Home page, QuickBooks Online and the trial](https://www.estimaterocket.com/)
 - [Interior painting template](https://support.estimaterocket.com/item-templates/using-the-interior-painting-item-template)
@@ -686,7 +686,7 @@ Vendor pages only. Checked December 30, 2026, except where a page itself dates a
 - **Whether PaintScout's public pricing page and the help-center seat table are the same offer for a new account.** The pricing page prints $119 and $99 without the words "per user" in the extract. The help-center table prints those figures as per-user Sales prices. Team seats are $20 either way. This guide uses the help-center per-user reading and the pricing-page dollar amounts.
 - **Whether PaintScout QuickBooks sync includes estimates as estimates.** The painting-estimates FAQ says estimates, invoices, and payments stay in sync. The QuickBooks Online article describes exporting invoices, deposit invoices, and payments.
 - **The name of Estimate Rocket's $359 plan.** The December 30 pricing extract showed Launch at $139, Accelerate at $259, and a third card at $359 with 15 full users. The third card's name did not appear in that extract.
-- **Estimate Rocket's billing term, and whether the 50% offer changes extra-user prices.** The pricing page prints monthly amounts and a 90-day refund. It does not say, in the extract used here, whether the regular subscription is month-to-month. The extra-user prices are printed beside the regular plan prices. The page does not say the promotional price also cuts those extra-user prices.
+- **Estimate Rocket's billing term, and whether the ended 50% offer changed extra-user prices.** The pricing page prints monthly amounts and a 90-day refund. It does not say, in the extract used here, whether the regular subscription is month-to-month. The extra-user prices are printed beside the regular plan prices. The December 30 page did not say the promotional price also cut those extra-user prices.
 - **Whether Estimate Rocket's card and ACH rates have changed since the help article.** The ACH article prints 3.4% and 0.85% and does not show a last-updated date. The site footer on the help pages says 2025.
 - **Whether DripJobs production rates and job costing are included in Pro or Advanced.** The pricing page lists both as paid add-ons. The painting page describes production-rate estimating as part of the product. The painting FAQ says Advanced includes job costing. The pricing FAQ lists job costing as a $49 add-on.
 - **DripJobs's ACH rate, extra-user price, and QuickBooks direction.** The invoicing page says ACH has a lower fee than cards and does not print the percentage. Additional users are contact-for-pricing. The integrations page says customer data stays in sync both ways. The invoicing page says invoices and payments sync to QuickBooks Online.

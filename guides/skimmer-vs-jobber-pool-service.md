@@ -3,7 +3,7 @@ layout: guide
 title: Skimmer vs Jobber for a small pool service business
 description: Which fits an owner-operator or a 1–5 technician pool cleaning company, Skimmer or Jobber. Route scheduling, chemical readings, service reports, weekly service, quoting, invoicing, autopay, the tech app, QuickBooks, and prices checked December 30, 2026.
 trade: Pool service
-last_updated: 2026-12-30
+last_updated: 2027-01-01
 ---
 
 An owner-operator, or a pool cleaning company with one to five technicians, is usually buying software for a week of pools that already repeat: Tuesday's stops in order, the readings and the chemicals at each pool, the service email after the visit, a quote when a pump fails, the invoice for the visit or for the month, and a card or bank charge that does not depend on chasing a check. This page compares [Skimmer](https://www.getskimmer.com/pricing) and [Jobber](https://www.getjobber.com/pricing/) on that work. It is a comparison of the vendors' pricing pages and help centers, checked on December 30, 2026. We have not run either product on a route.
@@ -20,7 +20,7 @@ Pool Brain and Pool Office Manager are pool products billed by technician or by 
 
 ## Quick answer
 
-The figures in this section are the ones to budget. [Pricing](#pricing) has the billing term and the page each number came from. Jobber is running a new-customer offer, "Save up to 40%," that ends December 31, 2026 at 11:59 p.m. PT. Budget the regular price. The offer is in the pricing section. Where a total is arithmetic from two published rates, the sentence says so. Vendors change these prices.
+The figures in this section are the ones to budget. [Pricing](#pricing) has the billing term and the page each number came from. Jobber ran a year-end new-customer discount, "Save up to 40%," that ended December 31, 2026 at 11:59 p.m. PT. Budget the regular price. The ended offer is in the pricing section. Where a total is arithmetic from two published rates, the sentence says so. Vendors change these prices.
 
 **Pick Skimmer Getting Started if the book is still inside 49 serviced locations and the week is the route, the readings, the service email, and the invoice.** [Getting Started](https://www.getskimmer.com/pricing) is **$1 per serviced location per month**, **starts at $49**, and the card says that price **includes 49 serviced locations**. It is described for businesses servicing between 0 and 49 pools a month. Technicians and admins are unlimited on that card, so one tech and three techs pay the same location rate. The comparison table checks route builder, readings and dosages, service reports, the customer portal, one-time work orders, invoices, autopay, online payments, and QuickBooks Online on Getting Started. Quotes, job management, the Orenda LSI calculator, route optimization, and recurring work orders are checked on Scaling Up.
 
@@ -230,7 +230,7 @@ Technicians are not a line on the bill. Service texts are $0.029 a message on Ge
 
 The Grow article says a user is anyone who logs in on the website or in the app. The pricing-page tooltip, opened on the 5-user card on December 30, 2026, says a user is anyone who accesses the account at the office or in the field to view or manage the team's schedule, and that extra users are $29 a month each. The Core article says Core supports one user. The Connect article says Connect supports up to five. The team-size control on December 30 listed "Just me," "2–5 people," "6–10 people," "11–15 people," and "16+ people." There is no three-user option. The "2–5 people" cards print "5 users."
 
-The page's offer line is "Save up to 40%. Offer ends Dec 31." The footnote says promotional savings are based on total savings over 12 months when prepaid compared with the monthly no-commitment list price, that the offer is for new customers only, and that a subscriber must take an eligible plan before December 31, 2026 at 11:59 p.m. PT. Budget the regular column.
+On the December 30, 2026 check, the page's offer line was "Save up to 40%. Offer ends Dec 31." The footnote said promotional savings were based on total savings over 12 months when prepaid compared with the monthly no-commitment list price, that the offer was for new customers only, and that a subscriber had to take an eligible plan before December 31, 2026 at 11:59 p.m. PT. That offer ended December 31, 2026. Budget the regular column.
 
 **One user, "Just me," checked December 30, 2026.**
 
@@ -243,7 +243,7 @@ The page's offer line is "Save up to 40%. Offer ends Dec 31." The footnote says 
       <th>Month-to-month, no commitment</th>
       <th>Monthly, 1-year term</th>
       <th>Billed annually, prepaid</th>
-      <th>Promo on the annual card, 12 months, then the regular annual price</th>
+      <th>Ended promo on the annual card, 12 months, then the regular annual price</th>
     </tr>
   </thead>
   <tbody>
@@ -286,7 +286,7 @@ The page's offer line is "Save up to 40%. Offer ends Dec 31." The footnote says 
       <th>Month-to-month, no commitment</th>
       <th>Monthly, 1-year term</th>
       <th>Billed annually, prepaid</th>
-      <th>Promo on the annual card, 12 months, then the regular annual price</th>
+      <th>Ended promo on the annual card, 12 months, then the regular annual price</th>
     </tr>
   </thead>
   <tbody>
@@ -342,7 +342,7 @@ Skimmer's photo cap is a service-report limit. Getting Started is 5 photos on a 
 
 The industry page is not the price card. Jobber's pool page describes routing, checklists, on-my-way texts, optional line items, automatic payments, and Wisetack without naming Connect or Grow. Skimmer's home page describes route optimization and the LSI calculator without naming Scaling Up. The comparison table and the plan articles name the gates.
 
-Jobber's new-customer offer on the pricing page runs through December 31, 2026 at 11:59 p.m. PT. The annual promo figures, $22, $75, and $112 for one user, and $112 for five Connect users, last 12 months and then become the regular annual price. The month-to-month promo lasts 2 months. Budget the regular price.
+Jobber ran a year-end new-customer discount that ended December 31, 2026 at 11:59 p.m. PT. The annual promo figures, $22, $75, and $112 for one user, and $112 for five Connect users, lasted 12 months and then became the regular annual price. The month-to-month promo lasted 2 months. Budget the regular price.
 
 The vendor pages lead with results: revenue growth, hours saved, and customer quotes. Those are the vendors' figures. Nothing on this page comes from our using either product on a route.
 
@@ -412,7 +412,7 @@ Vendor pages only. Checked December 30, 2026, except where a page itself dates a
 
 **Jobber**
 
-- [Pricing, one-user and 2–5 people cards, card rates, the $29 additional user, the trial FAQ, and the new-customer offer](https://www.getjobber.com/pricing/)
+- [Pricing, one-user and 2–5 people cards, card rates, the $29 additional user, the trial FAQ, and the ended new-customer offer](https://www.getjobber.com/pricing/)
 - [Plus pricing, the user definition, and the five-, 10-, and 15-user packs](https://www.getjobber.com/plus/pricing/)
 - [FAQ, plan starting prices and the trial, last updated December 21, 2026](https://www.getjobber.com/faq/)
 - [Pool service product page](https://www.getjobber.com/industries/pool-service-software/)

@@ -3,7 +3,7 @@ layout: guide
 title: MoeGo vs DaySmart Pet for a small dog grooming business
 description: Which fits a solo groomer or a 2–5 groomer salon or mobile van, MoeGo or DaySmart Pet. Booking, deposits, vaccine records, van routing, card fees, and prices checked December 12, 2026.
 trade: Dog grooming
-last_updated: 2026-12-12
+last_updated: 2027-01-01
 ---
 
 A solo groomer, or a salon or mobile van with about two to five groomers, is usually buying software for a week of dogs that already come back: the six-week groom, the online book that has to stop when the table or the van is full, the reminder and the deposit that keep a no-show from emptying the morning, the rabies date on the pet, and the card taken at the table or in the driveway. A mobile week adds the order of the stops. This page compares [MoeGo](https://www.moego.pet/pricing) and [DaySmart Pet](https://www.daysmart.com/pet/pricing/) (formerly 123Pet) on that work. It is a comparison of the vendors' pricing pages and help centers, checked on December 12, 2026. We have not run either product on a groom.
@@ -119,7 +119,7 @@ The [no-show article](https://help.moego.pet/en/articles/13928127-appointment-ca
 
 **Payments and texts.** The [processing-fee article](https://help.moego.pet/en/articles/11271883-moego-pay-processing-fee-by-client), dated August 7, 2026, prints the rates to match if the fee is passed to the client: 2.9% plus 50 cents when the card is present, for a reader or tap to pay, and 3.4% plus 30 cents when it is not, for an online invoice, a card on file, or a card typed in. Client-paid fees are available with MoeGo Pay in permitted US states and in Australia. Debit surcharges can be turned off because some networks prohibit them. A tip the client adds after the invoice is sent is not included in the fee the client covers.
 
-Plan SMS credits renew each cycle and unused credits expire. The [SMS article](https://help.moego.pet/en/articles/17086525-purchase-and-manage-sms-add-on-packages), dated September 23, 2026, sells add-on packages at $15 for 100 credits, $50 for 500, $90 for 1,000, $160 for 2,000, and $500 for 10,000. Purchased credits do not expire. From October 1 through December 31, 2026, those same prices include 150, 600, 1,250, 2,500, and 12,500 credits. Ultimate's card lists unlimited auto messages, including the appointment reminder, the rebook reminder, and the pay-online invoice. The comparison table still prints a credit count next to the words "Unlimited auto message."
+Plan SMS credits renew each cycle and unused credits expire. The [SMS article](https://help.moego.pet/en/articles/17086525-purchase-and-manage-sms-add-on-packages), dated September 23, 2026, sells add-on packages at $15 for 100 credits, $50 for 500, $90 for 1,000, $160 for 2,000, and $500 for 10,000. Purchased credits do not expire. From October 1 through December 31, 2026, those same prices included 150, 600, 1,250, 2,500, and 12,500 credits. That holiday bonus ended December 31, 2026. Ultimate's card lists unlimited auto messages, including the appointment reminder, the rebook reminder, and the pay-online invoice. The comparison table still prints a credit count next to the words "Unlimited auto message."
 
 **QuickBooks and cancellation.** The [QuickBooks article](https://help.moego.pet/en/articles/11328054-moego-integration-quickbooks), dated June 2, 2026, syncs invoice data, including retail, packages, refunds, and MoeGo processing fees, and it creates sales receipts for MoeGo Pay. It says the integration is QuickBooks Online. It says the desktop version is not available. The opening note says MoeGo is evaluating a replacement because of sync problems, that nothing is removed while an account is using the current integration, and that no action is required from that account. The article does not name Basic, Growth, or Ultimate. The pricing cards checked on December 12 do not list QuickBooks.
 
@@ -204,7 +204,7 @@ The pages print a monthly price. They do not print an annual price or a per-memb
 </table>
 </div>
 
-Included SMS on the comparison tables: mobile Basic 200 per van, mobile Growth and Ultimate 900 per van, salon Basic 300 per location, salon Growth and Ultimate 1,350 per location. Ultimate also lists unlimited auto messages. Extra SMS packages, from the September 23, 2026 article, run from $15 to $500. Through December 31, 2026 those packages include the higher holiday credit counts. Card rates in the processing-fee article are 2.9% plus $0.50 when the card is present and 3.4% plus $0.30 when it is not.
+Included SMS on the comparison tables: mobile Basic 200 per van, mobile Growth and Ultimate 900 per van, salon Basic 300 per location, salon Growth and Ultimate 1,350 per location. Ultimate also lists unlimited auto messages. Extra SMS packages, from the September 23, 2026 article, run from $15 to $500. Through December 31, 2026 those packages included the higher holiday credit counts. That holiday bonus ended December 31, 2026. Card rates in the processing-fee article are 2.9% plus $0.50 when the card is present and 3.4% plus $0.30 when it is not.
 
 ### DaySmart Pet
 
@@ -289,7 +289,7 @@ MoeGo's no-show fee is an amount entered at cancellation, and it needs a card an
 
 The salon Smart Schedule sentence and the setup article disagree. The salon pricing card says Smart Schedule minimizes driving between appointments. The June 2, 2026 setup article says a salon does not consider driving time. The mobile half of that article does. One-click optimization is on the mobile Growth card. The route article does not name the plan. DaySmart's map article says the app does not optimize, and it does not name a plan either. A buyer who needs the reorder should budget MoeGo mobile Growth and should ask DaySmart which plan includes the map.
 
-Texting is a second limit on both products. MoeGo's included credits expire at renewal. Purchased credits do not, and through December 31, 2026 the add-on packages include the holiday counts. DaySmart prints a monthly confirmation pair and sells two-way texting as an add-on until Deluxe Growth. Text reminders wait on Twilio, and the reminders article says there is no same-day send. MoeGo's phone reminder is a call the client answers by pressing 1 or 2.
+Texting is a second limit on both products. MoeGo's included credits expire at renewal. Purchased credits do not. Through December 31, 2026 the add-on packages included the holiday counts, and that holiday bonus ended December 31, 2026. DaySmart prints a monthly confirmation pair and sells two-way texting as an add-on until Deluxe Growth. Text reminders wait on Twilio, and the reminders article says there is no same-day send. MoeGo's phone reminder is a call the client answers by pressing 1 or 2.
 
 Vaccine files are not the import spreadsheet. DaySmart's pet profile stores an expiration date and a document. The import table's rabies column is true or false, with no expiration column, and support turns the import on. MoeGo can require a date or a document on the online-booking question. Both vendors' articles say a "required" setting is not, by itself, a block on every booking. DaySmart shows an alert. MoeGo says staff-created bookings and check-in are separate paths.
 
@@ -345,7 +345,7 @@ Vendor pages only. Checked December 12, 2026, except where a page itself dates a
 - [Online booking prepayment and deposits](https://help.moego.pet/en/articles/11381543-online-booking-prepayment-deposit), May 28, 2026
 - [Cancel and no-show fees](https://help.moego.pet/en/articles/13928127-appointment-cancel-no-show), June 2, 2026
 - [Processing rates, 2.9% plus $0.50 and 3.4% plus $0.30](https://help.moego.pet/en/articles/11271883-moego-pay-processing-fee-by-client), August 7, 2026
-- [SMS add-on packages and the 2026 holiday credits](https://help.moego.pet/en/articles/17086525-purchase-and-manage-sms-add-on-packages), September 23, 2026
+- [SMS add-on packages and the ended 2026 holiday credits](https://help.moego.pet/en/articles/17086525-purchase-and-manage-sms-add-on-packages), September 23, 2026
 - [QuickBooks Online, and the note that the integration is under review](https://help.moego.pet/en/articles/11328054-moego-integration-quickbooks), June 2, 2026
 - [Cancel plan and account deletion](https://help.moego.pet/en/articles/11803174-moego-account-deletion-guide), June 2, 2026
 

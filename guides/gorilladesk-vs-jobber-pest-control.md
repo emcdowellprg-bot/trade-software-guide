@@ -3,7 +3,7 @@ layout: guide
 title: GorillaDesk vs Jobber for a small pest control business
 description: Which fits an owner-operator or a pest control company of 2–5 technicians, GorillaDesk or Jobber. Routes, chemical records, agreements, and prices checked November 29, 2026.
 trade: Pest control
-last_updated: 2026-11-29
+last_updated: 2027-01-01
 ---
 
 A small residential pest control company is usually buying software for a week of repeat stops: the monthly or quarterly treatment that should already be on the route, the agreement that should bill itself, the chemical record a state inspector can ask for, the termite or wood-destroying-insect note, and the invoice the customer pays without a second trip to the office. This page compares [GorillaDesk](https://gorilladesk.com/pricing/) and [Jobber](https://www.getjobber.com/pricing/) on that work for an owner-operator or a company of about two to five technicians. It is a comparison of the vendors' pricing pages and help centers, checked on November 29, 2026. We have not run either product on a route.
@@ -16,7 +16,7 @@ It stays with GorillaDesk and Jobber. A shop that is also weighing Housecall Pro
 
 ## Quick answer
 
-Prices below are the ones to budget. The pricing section has the date, the billing term, and the page each number came from. Jobber is also running a new-customer discount through November 30, 2026. Budget the regular price. The discount is in the pricing section. The which-to-choose section maps the same prices to a specific shop.
+Prices below are the ones to budget. The pricing section has the date, the billing term, and the page each number came from. Jobber ran a new-customer discount through November 30, 2026. That offer ended November 30, 2026. Budget the regular price. The ended discount is in the pricing section. The which-to-choose section maps the same prices to a specific shop.
 
 **One route, and the technician logs the chemical on the phone.** [GorillaDesk Basic](https://gorilladesk.com/pricing/) is **$49 per month** for the first schedule, paid monthly. The [plans article](https://intercom.help/gorilladesk/en/articles/431660-plans-pricing), written February 8, 2026, says Basic includes material tracking and reporting, invoices, estimates, and work orders, and that the mobile app has no extra charge. The [job-completion article](https://intercom.help/gorilladesk/en/articles/5624512-completing-a-job-on-desktop-and-mobile), written May 22, 2025, says materials can be added from the phone. Stripe and Square are on the Basic card. GorillaDesk does not publish the card rate. The rate is the processor's.
 
@@ -225,7 +225,7 @@ Texting is $5 per month plus the credit packs above. The phone integration start
 
 A user is anyone who opens the account, in the office or in the field, to view or manage the schedule. The pricing page says additional users are $29 per month. The Core article says Core supports one user, so this table treats Core as one login. See unverified claims.
 
-The packs below are the 1-user and 5-user packs. The order in each price cell is month-to-month, then monthly billing on a 1-year term, then annual prepay. These are the regular prices, the ones to budget. A new-customer offer runs through November 30, 2026 at 11:59 p.m. PT. It is separate from the regular price.
+The packs below are the 1-user and 5-user packs. The order in each price cell is month-to-month, then monthly billing on a 1-year term, then annual prepay. These are the regular prices, the ones to budget. A new-customer offer ran through November 30, 2026 at 11:59 p.m. PT. That offer ended November 30, 2026. It is separate from the regular price.
 
 <div class="table-scroll">
 <table>
@@ -278,7 +278,7 @@ The packs below are the 1-user and 5-user packs. The order in each price cell is
 </table>
 </div>
 
-The intro prices on those packs, for new customers who subscribe before the offer ends, are: Core annual $21 for 12 months, then $29; Connect for one user, $70 for 12 months, then $99, or $84 for three months, then $139; Connect for five users, $105 for 12 months, then $149, or $120 for three months, then $199. The 1-year monthly intro on five-user Connect is $85 for three months, then $169. Budget the regular column.
+The intro prices on those packs, for new customers who subscribed before that offer ended on November 30, 2026, were: Core annual $21 for 12 months, then $29; Connect for one user, $70 for 12 months, then $99, or $84 for three months, then $139; Connect for five users, $105 for 12 months, then $149, or $120 for three months, then $199. The 1-year monthly intro on five-user Connect is $85 for three months, then $169. Budget the regular column.
 
 The cheaper regular columns are a 12-month term. Cancel a monthly 1-year plan early and Jobber keeps billing through the end of the year. An annual prepay is not refunded. Access continues until the term ends. Month-to-month with no commitment stops at the end of the current billing period. The trial is 14 days of Grow, with no credit card. Add-ons are not available during the trial.
 
@@ -316,7 +316,7 @@ The import is not the history. GorillaDesk's pricing FAQ says the free import is
 
 Online booking and the customer portal are a Pro purchase on GorillaDesk. On Jobber they are on Core, and Core is the plan the chemical article leaves out. A shop that wants both the portal and the chemical log is comparing GorillaDesk Pro with Jobber Connect, not GorillaDesk Basic with Jobber Core.
 
-Jobber's $29 and $149 prices, for one Core user and for five Connect users, are a one-year term when they are the annual figures. The no-commitment prices are $49 and $199. The new-customer discount on Jobber's pricing page runs through November 30, 2026. GorillaDesk's $49 and $99 are the monthly first-schedule prices.
+Jobber's $29 and $149 prices, for one Core user and for five Connect users, are a one-year term when they are the annual figures. The no-commitment prices are $49 and $199. Jobber ran a new-customer discount that ended November 30, 2026. GorillaDesk's $49 and $99 are the monthly first-schedule prices.
 
 Both sites lead with customer quotes and company counts. Those are the vendors' figures. Nothing on this page comes from our using either product on a route.
 
@@ -383,7 +383,7 @@ Vendor pages only. Checked November 29, 2026. No affiliate links.
 
 **Jobber**
 
-- [Pricing, plan features, card rates, user definition, the trial, and the new-customer offer](https://www.getjobber.com/pricing/)
+- [Pricing, plan features, card rates, user definition, the trial, and the ended new-customer offer](https://www.getjobber.com/pricing/)
 - [Pest control product page](https://www.getjobber.com/industries/pest-control-software/), modified October 30, 2026
 - [The Core plan](https://help.getjobber.com/en/articles/the-core-plan/), updated November 27, 2026
 - [The Connect plan](https://help.getjobber.com/en/articles/the-connect-plan/), updated November 27, 2026
