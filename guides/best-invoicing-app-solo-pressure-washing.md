@@ -3,7 +3,7 @@ layout: guide
 title: Best invoicing app for a solo pressure washing business
 description: Which of Jobber, Housecall Pro, and FreshBooks fits a one-person pressure washing business that quotes, invoices, and takes payment on site. Prices checked November 20, 2026.
 trade: Pressure washing
-last_updated: 2026-11-20
+last_updated: 2027-01-01
 ---
 
 A solo pressure washer is usually buying software for one driveway at a time: a quote for the house, the flatwork, or the roof, the wash itself, and a card or bank payment taken before the hose is reeled up. The same customer may be back every month or every quarter. This page compares [Jobber](https://www.getjobber.com/pricing/), [Housecall Pro](https://www.housecallpro.com/pricing/), and [FreshBooks](https://www.freshbooks.com/pricing) on that work. It is a comparison of the vendors' pricing pages and help centers, checked on November 20, 2026. We have not run any of these products on a job.
@@ -293,7 +293,7 @@ The $35 additional-user price is printed on the MAX card. Basic and Essentials d
 
 ### FreshBooks
 
-The pricing page lists a regular monthly price and a yearly price that is 10% under twelve times that monthly price. The same figures are in the 2026 price-change FAQ. A campaign on the pricing page, the day this guide was checked, offers 90% off for four months. Budget the regular price. The four-month price is the promotion.
+The pricing page lists a regular monthly price and a yearly price that is 10% under twelve times that monthly price. The same figures are in the 2026 price-change FAQ. A campaign on the pricing page, the day this guide was checked, offered 90% off for four months. That 90% campaign is no longer the offer on FreshBooks' pricing page. Budget the regular price.
 
 <div class="table-scroll">
 <table>
@@ -303,7 +303,7 @@ The pricing page lists a regular monthly price and a yearly price that is 10% un
       <th>Billable clients</th>
       <th>Monthly</th>
       <th>Yearly</th>
-      <th>Monthly during the 4-month promotion</th>
+      <th>Monthly during the ended 4-month promotion</th>
     </tr>
   </thead>
   <tbody>

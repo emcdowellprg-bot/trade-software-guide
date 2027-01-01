@@ -3,7 +3,7 @@ layout: guide
 title: Jobber vs Housecall Pro for a small pest control business
 description: Which fits an owner-operator or a pest control company of 2–5 technicians, Jobber or Housecall Pro. Recurring treatments, routes, chemical records, service plans, booking, payments, and prices checked December 28, 2026.
 trade: Pest control
-last_updated: 2026-12-28
+last_updated: 2027-01-01
 ---
 
 A small residential pest control company is usually buying software for a week of repeat stops: the monthly or quarterly treatment that should already be on the route, the agreement that should bill itself, the chemical or treatment note a customer or an inspector can ask for, the time a new customer books an inspection without a phone call, and the invoice that gets paid from the driveway. This page compares [Jobber](https://www.getjobber.com/pricing/) and [Housecall Pro](https://www.housecallpro.com/industries/pest-control-software/) on that work for an owner-operator or a company of about two to five technicians. It is a comparison of the vendors' pricing pages and help centers, checked on December 28, 2026. We have not run either product on a route.
@@ -16,7 +16,7 @@ It stays with Jobber and Housecall Pro. A shop that is also weighing GorillaDesk
 
 ## Quick answer
 
-Prices below are the ones to budget. The pricing section has the date, the billing term, and the page each number came from. Jobber is running a new-customer offer, "Save up to 40%," that ends December 31, 2026 at 11:59 p.m. PT. Budget the regular price. The offer is in the pricing section. Housecall Pro's pricing page also prints 50% off for three months against the month-to-month price. Budget the regular price there too.
+Prices below are the ones to budget. The pricing section has the date, the billing term, and the page each number came from. Jobber ran a year-end new-customer discount, "Save up to 40%," that ended December 31, 2026 at 11:59 p.m. PT. Budget the regular price. The ended offer is in the pricing section. Housecall Pro's pricing page also prints 50% off for three months against the month-to-month price. Budget the regular price there too.
 
 **One login, and the chemical log will live somewhere else.** [Jobber Core](https://help.getjobber.com/en/articles/the-core-plan/), updated December 11, 2026, is the one-person plan. With annual billing selected and the team-size control on "Just me" on December 28, 2026, the card prints **$29 per month billed annually** and also prints **$49 per month**. The page says the displayed price is annual prepaid. Core includes the calendar, a recurring or one-off job, quotes, invoices, online booking, and client hub. The [chemical-tracking article](https://help.getjobber.com/en/articles/chemical-tracking/), updated December 10, 2026, lists Connect, Grow, and Plus. It does not list Core. Checklists are also off Core on the pricing table.
 
@@ -182,7 +182,7 @@ The pricing FAQ says the trial is 14 days of MAX with no credit card, and that t
 
 The Grow article says a user is anyone who logs in on the website or in the app. The Plus pricing page, next to the Plus packs, says a user is anyone who accesses the account, in the office or in the field, to view or manage the schedule. The Core article says Core supports one user. The Connect article says Connect supports up to five. This table treats the December 28 cards as one-login prices. The five-user Connect price was not on that view.
 
-With annual billing selected, each one-user card prints two monthly figures besides the regular annual price. The page's offer line is "Save up to 40%. Offer ends Dec 31." The promotional figure is the price for 12 months, then the regular annual price. The higher figure is printed on the same card and is not labeled, on the December 28 extract, as the no-commitment monthly price or as the monthly price on a one-year term. The pricing FAQ describes both of those monthly options. The page says promotional savings are based on total savings over 12 months when prepaid compared with the monthly no-commitment list price, that the offer is for new customers only, and that a subscriber must take an eligible plan before December 31, 2026 at 11:59 p.m. PT. Budget the regular annual column.
+With annual billing selected on December 28, 2026, each one-user card printed two monthly figures besides the regular annual price. The page's offer line was "Save up to 40%. Offer ends Dec 31." The promotional figure was the price for 12 months, then the regular annual price. The higher figure is printed on the same card and is not labeled, on the December 28 extract, as the no-commitment monthly price or as the monthly price on a one-year term. The pricing FAQ describes both of those monthly options. The page said promotional savings were based on total savings over 12 months when prepaid compared with the monthly no-commitment list price, that the offer was for new customers only, and that a subscriber had to take an eligible plan before December 31, 2026 at 11:59 p.m. PT. That offer ended December 31, 2026. Budget the regular annual column.
 
 <div class="table-scroll">
 <table>
@@ -191,7 +191,7 @@ With annual billing selected, each one-user card prints two monthly figures besi
       <th>Plan</th>
       <th>Users on the view that was read</th>
       <th>Other figure on the annual card</th>
-      <th>Promo, 12 months, then the regular annual price</th>
+      <th>Ended promo, 12 months, then the regular annual price</th>
       <th>Regular, billed annually, prepaid</th>
     </tr>
   </thead>
@@ -285,7 +285,7 @@ The annual column is the month-to-month price minus the savings the card prints:
 
 For one person who will keep the chemical log somewhere else, the shelf prices are Jobber Core at $29 per month billed annually, with $49 also printed on that card, and Housecall Pro Basic at $79 month-to-month or $59 billed annually. Core is the lower annual subscription, and it includes the recurring job, the quote, the invoice, client hub, and online booking. The chemical-tracking article does not list Core. Basic includes job costing and review management. The pest FAQ says its visit notes are not a chemical-application record.
 
-For one person who will enter chemical records on the website, Jobber Connect is $99 billed annually, with $139 also printed on that card. That annual price is a one-year prepay. The December 28 promo price is $75 for 12 months, then $99, for a new customer who subscribes before the offer ends. Housecall Pro has no chemical-application record on the pages checked, so a shop that needs that record is not comparing Housecall Pro Basic with Jobber Connect on the same paperwork.
+For one person who will enter chemical records on the website, Jobber Connect is $99 billed annually, with $139 also printed on that card. That annual price is a one-year prepay. The December 28 promo price was $75 for 12 months, then $99, for a new customer who subscribed before that offer ended on December 31, 2026. Housecall Pro has no chemical-application record on the pages checked, so a shop that needs that record is not comparing Housecall Pro Basic with Jobber Connect on the same paperwork.
 
 For one person who wants the agreement to charge a card, Jobber Connect is the plan the automatic-payments article names, at $99 billed annually for one user. Housecall Pro MAX is $329 billed monthly or $299 billed annually, and that price includes eight users. The Service Plan add-on in the billing article has no printed price, so a quote for that add-on on Basic or Essentials is still a quote. Until it arrives, the published Housecall Pro plan that lists the agreement is MAX.
 
@@ -309,7 +309,7 @@ QuickBooks will drift if the same customers are edited in both products. Jobber'
 
 The industry page is not the price card. Jobber's pest page describes routing, on-my-way texts, optional line items, chemical tracking, and automatic payments without naming Connect or Grow. Housecall Pro's pest page describes recurring jobs, routes, on-my-way texts, and service plans without naming Essentials or MAX. The service-plan line on the pricing card is MAX. The chemical-tracking line on Jobber's help article is Connect, Grow, and Plus.
 
-Jobber's $29 and $99 prices, for one Core user and for one Connect user, are a one-year prepay when they are the annual figures. The cards also print $49 and $139, unlabeled on the December 28 annual view. The new-customer offer on Jobber's pricing page runs through December 31, 2026 at 11:59 p.m. PT. Housecall Pro's $59 and $149 figures are the annual amounts. The month-to-month figures next to them are $79 and $189, and the FAQ says there is no long-term contract. The three-month half-off price is not the price to budget past month three. Cancelling Housecall Pro, on the billing article, waits on a phone call with the account owner.
+Jobber's $29 and $99 prices, for one Core user and for one Connect user, are a one-year prepay when they are the annual figures. The cards also print $49 and $139, unlabeled on the December 28 annual view. Jobber ran a year-end new-customer discount that ended December 31, 2026 at 11:59 p.m. PT. Housecall Pro's $59 and $149 figures are the annual amounts. The month-to-month figures next to them are $79 and $189, and the FAQ says there is no long-term contract. The three-month half-off price is not the price to budget past month three. Cancelling Housecall Pro, on the billing article, waits on a phone call with the account owner.
 
 Both sites lead with customer quotes and company counts. Those are the vendors' figures. Nothing on this page comes from our using either product on a route.
 
@@ -321,7 +321,7 @@ Choose Jobber if a repeating treatment should charge a saved card or a bank acco
 
 Choose Jobber if one person wants the lower annual subscription for the calendar, the recurring job, the quote, the invoice, and online booking, and the chemical log can live somewhere else. Core is $29 billed annually, with $49 also printed. The reminder, the route reorder, the checklist, QuickBooks Online, and the chemical record are on Connect.
 
-Choose Jobber if you will stay the year for the annual prepaid price. The December 28 promo, $22 then $29 on Core and $75 then $99 on one-user Connect, is for a new customer who subscribes before December 31, 2026 at 11:59 p.m. PT. Budget the regular price after those 12 months.
+Choose Jobber if you will stay the year for the annual prepaid price. The December 28 promo, $22 then $29 on Core and $75 then $99 on one-user Connect, was for a new customer who subscribed before December 31, 2026 at 11:59 p.m. PT. That offer ended December 31, 2026. Budget the regular price.
 
 ## Choose Housecall Pro if
 
@@ -367,7 +367,7 @@ Vendor pages only. Checked December 28, 2026, except where a help article's own 
 
 **Jobber**
 
-- [Pricing, plan features, card rates, the $29 additional user, the trial FAQ, and the new-customer offer](https://www.getjobber.com/pricing/)
+- [Pricing, plan features, card rates, the $29 additional user, the trial FAQ, and the ended new-customer offer](https://www.getjobber.com/pricing/)
 - [Plus pricing, the user definition, and the five-, 10-, and 15-user packs](https://www.getjobber.com/plus/pricing/)
 - [FAQ, plan starting prices and the trial, last updated December 21, 2026](https://www.getjobber.com/faq/)
 - [Pest control product page](https://www.getjobber.com/industries/pest-control-software/)

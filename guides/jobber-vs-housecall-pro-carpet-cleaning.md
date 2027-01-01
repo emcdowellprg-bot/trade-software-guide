@@ -3,7 +3,7 @@ layout: guide
 title: Jobber vs Housecall Pro for a small carpet cleaning business
 description: Which fits an owner-operator or a 1–5 truck carpet and upholstery cleaning business, Jobber or Housecall Pro. Room and square-footage quotes, truck-mount days, booking, payments, reviews, maintenance reminders, and prices checked December 29, 2026.
 trade: Carpet cleaning
-last_updated: 2026-12-29
+last_updated: 2027-01-01
 ---
 
 A small carpet cleaning business is usually buying software for a week of houses: the quote for the rooms or the square footage, the upholstery or stain add-on, the truck-mount on the calendar, the text so someone is home, the card at the door, the review ask after the job, and the reminder that brings that house back in six or twelve months. This page compares [Jobber](https://www.getjobber.com/pricing/) and [Housecall Pro](https://www.housecallpro.com/pricing/) on that work for an owner-operator or a company of about one to five trucks. It is a comparison of the vendors' pricing pages and help centers, checked on December 29, 2026. We have not run either product on a job.
@@ -18,7 +18,7 @@ It stays with that size. A multi-truck restoration company and a franchise rollu
 
 ## Quick answer
 
-Prices below are the ones to budget. The pricing section has the date, the billing term, and the page each number came from. Jobber is running a new-customer offer, "Save up to 40%," that ends December 31, 2026 at 11:59 p.m. PT. Budget the regular price. The offer is in the pricing section. Housecall Pro's pricing page also prints 50% off for three months against the month-to-month price. Budget the regular price there too.
+Prices below are the ones to budget. The pricing section has the date, the billing term, and the page each number came from. Jobber ran a year-end new-customer discount, "Save up to 40%," that ended December 31, 2026 at 11:59 p.m. PT. Budget the regular price. The ended offer is in the pricing section. Housecall Pro's pricing page also prints 50% off for three months against the month-to-month price. Budget the regular price there too.
 
 **One login. A quantity on the quote, the calendar, online booking, and the invoice.** [Jobber Core](https://help.getjobber.com/en/articles/the-core-plan/), updated December 11, 2026, is the one-person plan. With annual billing selected and the team-size control on "Just me" on December 29, 2026, the card prints **$29 per month billed annually** and also prints **$49 per month**. The page says the displayed price is annual prepaid. Core includes the calendar, a recurring or one-off job, quotes, invoices, online booking, client hub, and a [price book](https://help.getjobber.com/en/articles/pricebook/) on every plan. [Quote basics](https://help.getjobber.com/en/articles/quote-basics/), updated December 8, 2026, puts a required quantity on every line item, so a room count or a square-footage figure is a field on the quote. The Core article says optional line items and on-my-way texts are not on Core.
 
@@ -222,7 +222,7 @@ Every plan includes the iOS and Android app, in English and Spanish, and the pri
 
 The Grow article says a user is anyone who logs in on the website or in the app. The Plus pricing page, next to the Plus packs, says a user is anyone who accesses the account, in the office or in the field, to view or manage the schedule. The Core article says Core supports one user. The Connect article says Connect supports up to five. This table treats the December 29 cards as one-login prices. The five-user Connect price was not on that view.
 
-With annual billing selected, each one-user card prints two monthly figures besides the regular annual price. The page's offer line is "Save up to 40%. Offer ends Dec 31." The promotional figure is the price for 12 months, then the regular annual price. The higher figure is printed on the same card and is not labeled, on the December 29 extract, as the no-commitment monthly price or as the monthly price on a one-year term. The pricing FAQ describes both of those monthly options. The page says promotional savings are based on total savings over 12 months when prepaid compared with the monthly no-commitment list price, that the offer is for new customers only, and that a subscriber must take an eligible plan before December 31, 2026 at 11:59 p.m. PT. Budget the regular annual column.
+With annual billing selected on December 29, 2026, each one-user card printed two monthly figures besides the regular annual price. The page's offer line was "Save up to 40%. Offer ends Dec 31." The promotional figure was the price for 12 months, then the regular annual price. The higher figure is printed on the same card and is not labeled, on the December 29 extract, as the no-commitment monthly price or as the monthly price on a one-year term. The pricing FAQ describes both of those monthly options. The page said promotional savings were based on total savings over 12 months when prepaid compared with the monthly no-commitment list price, that the offer was for new customers only, and that a subscriber had to take an eligible plan before December 31, 2026 at 11:59 p.m. PT. That offer ended December 31, 2026. Budget the regular annual column.
 
 <div class="table-scroll">
 <table>
@@ -231,7 +231,7 @@ With annual billing selected, each one-user card prints two monthly figures besi
       <th>Plan</th>
       <th>Users on the view that was read</th>
       <th>Other figure on the annual card</th>
-      <th>Promo, 12 months, then the regular annual price</th>
+      <th>Ended promo, 12 months, then the regular annual price</th>
       <th>Regular, billed annually, prepaid</th>
     </tr>
   </thead>
@@ -355,7 +355,7 @@ QuickBooks will drift if the same customers are edited in both products. Jobber'
 
 The industry page is not the price card. Jobber's carpet page describes routing, on-my-way texts, optional line items, and automatic payments without naming Connect or Grow. Housecall Pro's carpet page describes reminders, routes, postcards, reviews, and QuickBooks without naming Essentials or MAX. The service-plan line on the pricing card is MAX.
 
-Jobber's $29 and $99 prices, for one Core user and for one Connect user, are a one-year prepay when they are the annual figures. The cards also print $49 and $139, unlabeled on the December 29 annual view. The new-customer offer on Jobber's pricing page runs through December 31, 2026 at 11:59 p.m. PT. Housecall Pro's $59 and $149 figures are the annual amounts. The month-to-month figures next to them are $79 and $189, and the FAQ says there is no long-term contract. The three-month half-off price is not the price to budget past month three. Cancelling Housecall Pro, on the billing article, waits on a phone call with the account owner.
+Jobber's $29 and $99 prices, for one Core user and for one Connect user, are a one-year prepay when they are the annual figures. The cards also print $49 and $139, unlabeled on the December 29 annual view. Jobber ran a year-end new-customer discount that ended December 31, 2026 at 11:59 p.m. PT. Housecall Pro's $59 and $149 figures are the annual amounts. The month-to-month figures next to them are $79 and $189, and the FAQ says there is no long-term contract. The three-month half-off price is not the price to budget past month three. Cancelling Housecall Pro, on the billing article, waits on a phone call with the account owner.
 
 Both sites lead with customer quotes and company counts. Those are the vendors' figures. Nothing on this page comes from our using either product on a job.
 
@@ -391,7 +391,7 @@ Vendor pages only. Checked December 29, 2026, except where a help article's own 
 
 **Jobber**
 
-- [Pricing, plan features, card rates, the $29 additional user, the trial FAQ, and the new-customer offer](https://www.getjobber.com/pricing/)
+- [Pricing, plan features, card rates, the $29 additional user, the trial FAQ, and the ended new-customer offer](https://www.getjobber.com/pricing/)
 - [Plus pricing, the user definition, and the five-, 10-, and 15-user packs](https://www.getjobber.com/plus/pricing/)
 - [FAQ, plan starting prices and the trial, last updated December 21, 2026](https://www.getjobber.com/faq/)
 - [Carpet cleaning product page](https://www.getjobber.com/industries/carpet-cleaning-software/)

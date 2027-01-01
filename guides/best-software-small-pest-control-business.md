@@ -3,7 +3,7 @@ layout: guide
 title: Best software for a small pest control business
 description: Which of GorillaDesk, Jobber, Housecall Pro, FieldRoutes, PestPac, and Briostack fits a residential pest control company of 1–5 technicians. Routes, agreements, chemical records, and prices checked November 28, 2026.
 trade: Pest control
-last_updated: 2026-11-28
+last_updated: 2027-01-01
 ---
 
 A small residential pest control company is usually buying software for a week of repeat stops: the monthly or quarterly treatment that should already be on the route, the agreement that should bill itself, the chemical record the state can ask for, the inspection note or wood-destroying-insect report, and the invoice the customer pays without a second trip to the office. This page compares [GorillaDesk](https://gorilladesk.com/pricing/), [Jobber](https://www.getjobber.com/pricing/), [Housecall Pro](https://www.housecallpro.com/industries/pest-control-software/), [FieldRoutes](https://www.fieldroutes.com/company/pricing), [PestPac](https://www.pestpac.com/pricing), and [Briostack](https://www.briostack.com/additionalpricing/) on that work for an owner-operator or a company of up to about five technicians. It is a comparison of the vendors' pricing pages and help centers, checked on November 28, 2026. We have not run any of these products on a route.
@@ -299,7 +299,7 @@ Texting is $5 per month plus the credit packs above. The phone integration start
 
 A user is anyone who opens the account, in the office or in the field, to view or manage the schedule. The pricing page says additional users are $29 per month. The Core article says Core supports one user, so this table treats Core as one login. See unverified claims.
 
-The packs below are the 1-user and 5-user packs. The order in each price cell is month-to-month, then monthly billing on a 1-year term, then annual prepay. These are the regular prices, the ones to budget. A new-customer offer runs through November 30, 2026 at 11:59 p.m. PT. It is separate from the regular price.
+The packs below are the 1-user and 5-user packs. The order in each price cell is month-to-month, then monthly billing on a 1-year term, then annual prepay. These are the regular prices, the ones to budget. A new-customer offer ran through November 30, 2026 at 11:59 p.m. PT. That offer ended November 30, 2026. It is separate from the regular price.
 
 <div class="table-scroll">
 <table>
@@ -352,7 +352,7 @@ The packs below are the 1-user and 5-user packs. The order in each price cell is
 </table>
 </div>
 
-The intro prices on those packs, for new customers who subscribe before the offer ends, are: Core annual $21 for 12 months, then $29; Connect for one user, $70 for 12 months, then $99, or $84 for three months, then $139; Connect for five users, $105 for 12 months, then $149, or $120 for three months, then $199. The 1-year monthly intro on five-user Connect is $85 for three months, then $169. Budget the regular column.
+The intro prices on those packs, for new customers who subscribed before that offer ended on November 30, 2026, were: Core annual $21 for 12 months, then $29; Connect for one user, $70 for 12 months, then $99, or $84 for three months, then $139; Connect for five users, $105 for 12 months, then $149, or $120 for three months, then $199. The 1-year monthly intro on five-user Connect is $85 for three months, then $169. Budget the regular column.
 
 The cheaper regular columns are a 12-month term. Cancel a monthly 1-year plan early and Jobber keeps billing through the end of the year. An annual prepay is not refunded. Access continues until the term ends. Month-to-month with no commitment stops at the end of the current billing period. The trial is 14 days of Grow, with no credit card. Add-ons are not available during the trial.
 
@@ -439,7 +439,7 @@ QuickBooks will drift if the same customers are edited in both products. Jobber'
 
 The import is not the history. GorillaDesk's pricing FAQ says the free import is contacts, addresses, notes, and a starting balance, and that complete past service or billing history is not imported. The plans article says job data can be part of a migration that takes up to five business days. PestPac and FieldRoutes do not print a migration price. Briostack prints $150 for non-standard data manipulation, $500 for a Sentricon migration, and $250 for an additional Silver import.
 
-Jobber's $29 and $149 prices, for one Core user and for five Connect users, are a one-year term when they are the annual figures. The no-commitment prices are $49 and $199. The new-customer discount on Jobber's pricing page runs through November 30, 2026. GorillaDesk's $49 and $99 are the monthly first-schedule prices. Housecall Pro's $59 and $299 figures are the annual amounts in the pest FAQ. The generic pricing page showed `$XX` in the plan-card dollar fields.
+Jobber's $29 and $149 prices, for one Core user and for five Connect users, are a one-year term when they are the annual figures. The no-commitment prices are $49 and $199. Jobber ran a new-customer discount that ended November 30, 2026. GorillaDesk's $49 and $99 are the monthly first-schedule prices. Housecall Pro's $59 and $299 figures are the annual amounts in the pest FAQ. The generic pricing page showed `$XX` in the plan-card dollar fields.
 
 FieldRoutes, PestPac, and Briostack lead with results: revenue growth, a share of a published top-100 list, customer quotes. Those are the vendors' figures. Nothing on this page comes from our using any of these products on a route.
 
@@ -486,7 +486,7 @@ Vendor pages only. Checked November 28, 2026. No affiliate links.
 
 **Jobber**
 
-- [Pricing, plan features, card rates, user definition, the trial, and the new-customer offer](https://www.getjobber.com/pricing/)
+- [Pricing, plan features, card rates, user definition, the trial, and the ended new-customer offer](https://www.getjobber.com/pricing/)
 - [Pest control product page](https://www.getjobber.com/industries/pest-control-software/), modified October 30, 2026
 - [The Core plan](https://help.getjobber.com/en/articles/the-core-plan/), updated November 27, 2026
 - [The Connect plan](https://help.getjobber.com/en/articles/the-connect-plan/), updated November 27, 2026

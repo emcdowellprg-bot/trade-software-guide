@@ -3,7 +3,7 @@ layout: guide
 title: Jobber vs ServiceTitan for a small plumbing company
 description: Which fits a 2–10 truck residential plumbing shop, Jobber or ServiceTitan. Emergency dispatch, water-heater quotes, drain agreements, QuickBooks, and prices checked December 25, 2026.
 trade: Plumbing
-last_updated: 2026-12-25
+last_updated: 2027-01-01
 ---
 
 A small residential plumbing shop is usually buying software for a week that mixes a burst pipe or a drain emergency, a water-heater or repipe quote with more than one option, a deposit and a return visit, and a drain or water-heater agreement that should come back on the calendar. The same week needs a price that does not get rebuilt in the driveway, an invoice the customer can pay, and a phone the tech can use at the curb. This page compares [Jobber](https://www.getjobber.com/pricing/) and [ServiceTitan](https://www.servicetitan.com/pricing) on that work for a shop of about two to ten trucks. It is a document comparison of the vendors' official pricing pages, industry pages, and help centers, checked on December 25, 2026. We have not run either product on a job.
@@ -22,7 +22,7 @@ Jobber Plus is in the pricing section so the included receptionist and the inclu
 
 ## Quick answer
 
-Prices below are the ones to budget for Jobber. The pricing section has the date, the billing term, and the page each number came from. Jobber's pricing cards currently show a new-customer offer that ends December 31, 2026. Budget the regular price. ServiceTitan does not publish a subscription price. There is no ServiceTitan dollar to put next to these cards.
+Prices below are the ones to budget for Jobber. The pricing section has the date, the billing term, and the page each number came from. Jobber ran a year-end new-customer discount that ended December 31, 2026. Budget the regular price. ServiceTitan does not publish a subscription price. There is no ServiceTitan dollar to put next to these cards.
 
 **Two to five people, each with a login, selling replacements and agreements.** [Jobber Connect](https://help.getjobber.com/en/articles/the-connect-plan/) is the plan the Connect article describes for a small crew. That article, updated December 18, 2026, says the plan supports up to five users. On the [pricing page](https://www.getjobber.com/pricing/), with "2–5 people" selected, the five-user Connect card is **$149 per month billed annually**, **$169 per month on a one-year term billed monthly**, or **$199 month-to-month**. Connect is where QuickBooks Online, automatic payments on a recurring job, routing, and on-my-way texts are named. Optional line items, so a water-heater quote can carry a repair, a like-for-like replacement, and a larger unit, are on Grow. The five-user Grow card is **$229 billed annually**, **$259 on a one-year term**, or **$299 month-to-month**.
 
@@ -203,7 +203,7 @@ A user, in the Grow article, is anyone who needs to log in on the website or in 
 
 The team-size control offers "Just me," "2–5 people," "6–10 people," "11–15 people," and "16+ people." It does not offer a 3-user or an 8-user card. A shop of three is priced on the 5-user cards. A shop of eight is priced on the 10-user cards. Core appears only on "Just me." Plus appears on the team views as "Let's chat," with no dollar on the card. The pricing FAQ says Plus starts at $399 per month with annual billing. The public FAQ says Plus starts at $399 a month, starting at five users.
 
-The cards currently print a promotional price beside the regular price. The banner says "Save up to 40%. Offer ends Dec 31." The footnote says the offer is for new customers who subscribe before December 31, 2026 at 11:59 p.m. PT, and that the saving is measured against the month-to-month list price. On annual billing, the promo lasts 12 months and then the regular annual price applies. On month-to-month and on a one-year monthly term, the promo lasts 2 months. Budget the regular price.
+On the December 25, 2026 check, the cards printed a promotional price beside the regular price. The banner said "Save up to 40%. Offer ends Dec 31." The footnote said the offer was for new customers who subscribed before December 31, 2026 at 11:59 p.m. PT, and that the saving was measured against the month-to-month list price. On annual billing, the promo lasted 12 months and then the regular annual price applied. On month-to-month and on a one-year monthly term, the promo lasted 2 months. That offer ended December 31, 2026. Budget the regular price.
 
 The order in each price cell is month-to-month, then monthly billing on a 1-year term, then annual prepay. These are the regular prices, the ones to budget.
 
@@ -272,7 +272,7 @@ The order in each price cell is month-to-month, then monthly billing on a 1-year
 </table>
 </div>
 
-The promotional figures printed beside those regular prices, for a new customer who subscribes before the offer ends:
+The promotional figures printed beside those regular prices on the December 25 check, for a new customer who subscribed before that offer ended:
 
 <div class="table-scroll">
 <table>
@@ -363,7 +363,7 @@ Count the card rate you will actually pay. A card the customer pays online in Jo
 
 QuickBooks Desktop is a fork. Jobber's FAQ says the sync does not include Desktop. A Desktop client list can be imported once from a CSV. ServiceTitan's plumbing page names QuickBooks Desktop Premier and Enterprise, and the onboarding FAQ limits Desktop to the United States. QuickBooks Online from Jobber is one way, out of Jobber, on Connect and up, and Jobber says to edit shared records in Jobber. ServiceTitan's plumbing page says two-way. ServiceTitan's help center says a Customer Success Manager turns the Online integration on, describes a sync of invoices, payments, expenses, and sales tax, and documents exports into QuickBooks that skip returns and inventory adjustments.
 
-The commitment is the other half of the price. Jobber's $149 and $229 figures are annual prepays when they are the annual prices. Cancel that plan and the payment stays with Jobber through the end of the term. The month-to-month plan is the one that stops at the end of the current period. The promotional prices on the cards are not the prices to budget. ServiceTitan's terms say that if the only agreement is those terms, the subscription is month-to-month with 30 days' notice, and that a written order replaces that sentence. Ending a term early costs the remaining payments. The price itself was not on the website.
+The commitment is the other half of the price. Jobber's $149 and $229 figures are annual prepays when they are the annual prices. Cancel that plan and the payment stays with Jobber through the end of the term. The month-to-month plan is the one that stops at the end of the current period. The promotional prices that were on the cards are not the prices to budget. ServiceTitan's terms say that if the only agreement is those terms, the subscription is month-to-month with 30 days' notice, and that a written order replaces that sentence. Ending a term early costs the remaining payments. The price itself was not on the website.
 
 Jobber's trial pages disagree with each other. The pricing page says 14 days of Plus. The public FAQ says 14 days of Grow. Either way, the trial does not include the paid add-ons, and it does not require a card. ServiceTitan's pricing page does not print a trial. The account starts when a representative creates it.
 

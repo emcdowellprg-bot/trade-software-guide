@@ -3,7 +3,7 @@ layout: guide
 title: Best software for a small carpet cleaning business
 description: Which of Jobber, Housecall Pro, Workiz, Markate, GorillaDesk, ServiceMonster, and FreshBooks fits an owner-operator or a 1–5 person carpet and upholstery cleaning business. Quotes, booking, reminders, payments, and prices checked December 15, 2026.
 trade: Carpet cleaning
-last_updated: 2026-12-15
+last_updated: 2027-01-01
 ---
 
 A small carpet cleaning business is usually buying software for a week of houses: the quote for the rooms or the square footage, the upholstery or stain add-on, the truck on the calendar, the text so someone is home, the deposit or the card at the door, and the reminder that brings that house back in six or twelve months. Some of the same stops include tile and grout or a light commercial job. This page compares [Jobber](https://www.getjobber.com/pricing/), [Housecall Pro](https://www.housecallpro.com/pricing/), [Workiz](https://www.workiz.com/pricing-plans/), [Markate](https://www.markate.com/pricing), [GorillaDesk](https://gorilladesk.com/pricing/), [ServiceMonster](https://www.servicemonster.com/pricing), and [FreshBooks](https://www.freshbooks.com/pricing) on that work for an owner-operator or a company of up to about five people. It is a comparison of the vendors' pricing pages and help centers, checked on December 15, 2026. We have not run any of these products on a job.
@@ -210,7 +210,7 @@ The onboarding guide says you must be on Essentials or MAX to connect QuickBooks
 
 ## Workiz
 
-Workiz's [carpet cleaning page](https://www.workiz.com/industries/carpet-cleaning-software/) says the product is for home service pros in the US and Canada. It describes scheduling, good-better-best proposals, service plans, payment requests, on-my-way messages, and QuickBooks. It does not name Standard, Pro, or Ultimate, and it does not print a price. The [pricing page](https://www.workiz.com/pricing-plans/) labels each of those three plans "Request pricing." A banner on that page, checked December 15, 2026, offers 90% off the first three months for new accounts that subscribe by December 24, 2026. The sales rep applies that discount to the plan, not to add-ons. The regular price is not on the page.
+Workiz's [carpet cleaning page](https://www.workiz.com/industries/carpet-cleaning-software/) says the product is for home service pros in the US and Canada. It describes scheduling, good-better-best proposals, service plans, payment requests, on-my-way messages, and QuickBooks. It does not name Standard, Pro, or Ultimate, and it does not print a price. The [pricing page](https://www.workiz.com/pricing-plans/) labels each of those three plans "Request pricing." A banner on that page, checked December 15, 2026, offered 90% off the first three months for new accounts that subscribed by December 24, 2026. That Workiz offer ended December 24, 2026. The sales rep applied that discount to the plan, not to add-ons. The regular price is not on the page.
 
 The December 15 compare table assigns rows that the cells themselves did not show as checkmarks in the first render. The structured feature list on the same page did.
 
@@ -398,7 +398,7 @@ The annual column is the month-to-month price minus the savings the card prints:
 
 ### Workiz
 
-No subscription dollar is published. Standard, Pro, and Ultimate each say Request pricing. The 90% discount for three months, through December 24, 2026, has no regular price beside it, so the discount cannot be turned into a dollar to budget.
+No subscription dollar is published. Standard, Pro, and Ultimate each say Request pricing. The ended 90% discount for three months, through December 24, 2026, had no regular price beside it, so the discount cannot be turned into a dollar to budget.
 
 The pricing FAQ says a 7-day trial needs no credit card, that annual billing saves $400 or more, and that annual plans are billed at purchase. The billing FAQ, updated April 1, 2026, says every plan is an annual contract and that payment can be monthly or annual. The seat price is on the account's billing page, not on the public pricing page.
 
@@ -735,7 +735,7 @@ Vendor pages only. Checked December 15, 2026, except where a help article's own 
 - **Housecall Pro consumer-financing approval for a carpet cleaning business,** beyond the published "starting at 3.9%."
 - **The direction of Housecall Pro's ongoing QuickBooks Online sync.** The onboarding guide documents the import from QuickBooks Online into Housecall Pro and requires Essentials or MAX. The Essentials card calls the feature an import. The carpet FAQ says invoices, payments, and financial data auto-sync and does not name a plan.
 - **Housecall Pro campaign limits.** The July 17, 2026 article says campaigns are available to all pros, says some email features are not on Basic, lists allowances by plan, prices paid packages at $9, $19, $49, and $89 per month, says a later answer caps included email at 500 per day and per month, and says US location is required. The overage is described as small and is not given a number. Max+ is named in that article and is not a card on the pricing page fetched the same day.
-- **Workiz's subscription price, seat count, and card rate.** Standard, Pro, and Ultimate say Request pricing. The 90% discount for three months, through December 24, 2026, has no regular price beside it. The billing FAQ says seats have a price and does not print it. The Pay FAQ does not print a card percentage. ACH is 1%.
+- **Workiz's subscription price, seat count, and card rate.** Standard, Pro, and Ultimate say Request pricing. The ended 90% discount for three months, through December 24, 2026, had no regular price beside it. The billing FAQ says seats have a price and does not print it. The Pay FAQ does not print a card percentage. ACH is 1%.
 - **Whether Workiz service plans are included on Ultimate or sold as a separate add-on.** The December 15 compare table marks service plans included on Ultimate and not included on Standard or Pro. The October 6, 2026 FAQ calls Service Plans an add-on enabled from the Feature Center and does not print a price or name Ultimate.
 - **Whether Workiz QuickBooks sync is one way, and whether it includes Desktop.** The pricing FAQ says invoices, customers, and payments synchronize with QuickBooks Online. It does not say a change in QuickBooks comes back, and it does not name Desktop.
 - **Whether Markate's $5 employee charge and the $5 app-access row are the same fee.** The Team card, the employee-app row, and the FAQ each say $5 per employee. This guide counts it once. The FAQ does not say the $5 is discounted on the yearly base.

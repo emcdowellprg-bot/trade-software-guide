@@ -3,7 +3,7 @@ layout: guide
 title: Best software for a small HVAC business
 description: Which of Jobber, Housecall Pro's HVAC package, FieldEdge, Service Fusion, and FreshBooks fits an owner-operator or a 2–10 tech residential HVAC shop, and who ServiceTitan's pricing page is written for. Prices checked December 3, 2026.
 trade: HVAC
-last_updated: 2026-12-03
+last_updated: 2027-01-01
 ---
 
 A small residential HVAC shop is usually buying software for a week that mixes a no-cool call, a replacement quote at the kitchen table, a deposit and a return visit, and a maintenance agreement that should come back in spring and fall. The same week needs the equipment that is already on the property, a price that does not get rebuilt in the driveway, a way for the customer to finance the changeout, and an invoice the customer can pay. This page compares [Jobber](https://www.getjobber.com/pricing/), [Housecall Pro's HVAC package](https://www.housecallpro.com/industries/hvac-software/), [FieldEdge](https://fieldedge.com/pricing/), [Service Fusion](https://www.servicefusion.com/pricing), and [FreshBooks](https://www.freshbooks.com/pricing) on that work for an owner-operator or a shop of about two to ten technicians. It is a comparison of the vendors' pricing pages and help centers, checked on December 3, 2026. We have not run any of these products on a job.
@@ -22,7 +22,7 @@ Housecall Pro's prices below are the HVAC package, not the generic plan. The [pa
 
 ## Quick answer
 
-Prices below are the ones to budget. The pricing section has the date, the billing term, and the page each number came from. Housecall Pro's HVAC cards show 50% off for three months. FreshBooks' pricing page shows 90% off for four months and calls it a limited-time Black Friday deal. Budget the regular price. The discounts are in the pricing section.
+Prices below are the ones to budget. The pricing section has the date, the billing term, and the page each number came from. Housecall Pro's HVAC cards show 50% off for three months. FreshBooks ran a limited-time Black Friday deal of 90% off for four months. Budget the regular price. The discounts are in the pricing section.
 
 **One login, a calendar, a quote, and a tune-up that repeats.** [Jobber Core](https://help.getjobber.com/en/articles/the-core-plan/) is the one-person plan. With annual billing selected on December 3, 2026, the card shows **$29 per month billed annually** and also prints **$49 per month**. Core includes the calendar, online booking, quotes, invoices, recurring jobs, and card payments. A payment schedule, a deposit and later invoices, is on every plan and is set up on a quote or a one-off job. The Core article says optional line items and on-my-way texts are not on Core. QuickBooks Online, checklists, and automatic charging of a saved card are named on Connect.
 
@@ -471,7 +471,7 @@ No subscription dollar is published. The pricing page names Core, Demand AI, Fie
 
 The regular monthly prices and the annual totals below are the figures in the pricing-page data. The yearly control is labeled "Extra 10% Off." The stored annual totals are $248.40, $464.40, and $756.00. Select has no price in that page data.
 
-The Black Friday line on the same page is 90% off for four months: Lite $2.30 against $23, Plus $4.30 against $43, and Premium $7 against $70. The page calls it a limited-time offer and does not, in the text extracted for this guide, print an end date. Budget the regular column. This guide does not say the 90% offer also cuts the annual total. The page does not say that.
+The Black Friday line on the December 3, 2026 check was 90% off for four months: Lite $2.30 against $23, Plus $4.30 against $43, and Premium $7 against $70. The page called it a limited-time offer and did not, in the text extracted for this guide, print an end date. That Black Friday 90% deal is no longer the offer on FreshBooks' pricing page. Budget the regular column. This guide does not say the 90% offer also cut the annual total. The page did not say that.
 
 <div class="table-scroll">
 <table>
@@ -481,7 +481,7 @@ The Black Friday line on the same page is 90% off for four months: Lite $2.30 ag
       <th>Clients, active and archived</th>
       <th>Monthly</th>
       <th>Annual total in the page data</th>
-      <th>90% off, first 4 months</th>
+      <th>Ended 90% off, first 4 months</th>
     </tr>
   </thead>
   <tbody>
@@ -510,7 +510,7 @@ The Black Friday line on the same page is 90% off for four months: Lite $2.30 ag
 </table>
 </div>
 
-Team members are $11 per month. Advanced Payments is $20 per month on the Lite and Plus cards in the monthly view. Payroll is a separate add-on at $40 per month plus $6 per user, and it is not required to send an invoice. The page offers a 30-day money-back guarantee in the Black Friday line.
+Team members are $11 per month. Advanced Payments is $20 per month on the Lite and Plus cards in the monthly view. Payroll is a separate add-on at $40 per month plus $6 per user, and it is not required to send an invoice. The December 3 page offered a 30-day money-back guarantee in the Black Friday line.
 
 ### What a shop of this size actually compares
 
@@ -542,7 +542,7 @@ QuickBooks Online will drift if the same customers are edited in both products. 
 
 The import is not the history. FreshBooks counts archived clients against the cap, so a cleaned-up customer list can still force Premium. Deleting a client, not archiving them, is what frees a spot. Jobber's first QuickBooks connection can import clients and products once. FieldEdge's trial does not exist. The FAQ says the data move is part of onboarding, and it does not print a migration price.
 
-Jobber's $29 price is the annual figure on a one-user Core card. The card also prints $49. The five-user annual prices of $149 and $229 were last verified on Jobber's comparison page in August 2026, not on the team-size control this guide could read on December 3. Service Fusion's $220 and $552 figures are monthly equivalents of an annual prepay. Housecall Pro's $79 and $299 figures are the filled-in monthly prices. The 50% offer is three months. The HVAC annual fields were `$XX`. FreshBooks' $43 and $70 are monthly. The annual totals in the page data are $464.40 and $756. The 90% offer is four months.
+Jobber's $29 price is the annual figure on a one-user Core card. The card also prints $49. The five-user annual prices of $149 and $229 were last verified on Jobber's comparison page in August 2026, not on the team-size control this guide could read on December 3. Service Fusion's $220 and $552 figures are monthly equivalents of an annual prepay. Housecall Pro's $79 and $299 figures are the filled-in monthly prices. The 50% offer is three months. The HVAC annual fields were `$XX`. FreshBooks' $43 and $70 are monthly. The annual totals in the page data are $464.40 and $756. The ended 90% offer was four months.
 
 The vendor pages lead with results: hours saved, revenue growth, app-store ratings. Those are the vendors' figures. Nothing on this page comes from our using any of these products on a job.
 
@@ -668,6 +668,6 @@ Wisetack's longer quote rules, and the November 18, 2026 reading of this same Jo
 - **Whether Service Fusion's QuickBooks sync is one way, and whether PaySimple and the Stripe fee schedule are the same processor.** The pricing FAQ names PaySimple and names QuickBooks Online and Desktop. The posted fees are on a page titled Stripe Payments. The payments page mentions a Stripe card reader and says rates are "as low as" the posted card rate.
 - **Which Service Fusion plan includes the equipment fields and offline photos.** The mobile page describes equipment records and photos and does not name a plan. Job photo uploads are a Plus feature and a Starter add-on on the pricing page.
 - **ServiceTitan's price, term, trial, and which package includes which feature group.** No dollar amount was on the pricing page. The checkmarks did not render. The HVAC page says a one-to-two-truck shop may be better served elsewhere. It does not say whether a three-truck residential shop can buy Core today, and it does not price Pricebook Pro or Integrated Financing.
-- **FreshBooks' Black Friday end date, and whether the 90% discount applies to the annual total.** The page calls the offer limited-time and prices it as four months off the monthly card. The extracted text did not include an end date. The annual totals in the page data are the figures stored next to the regular monthly prices.
+- **FreshBooks' Black Friday end date, and whether the 90% discount applied to the annual total.** The December 3 page called the offer limited-time and priced it as four months off the monthly card. The extracted text did not include an end date. The annual totals in the page data are the figures stored next to the regular monthly prices. That Black Friday 90% deal is no longer the offer on FreshBooks' pricing page.
 - **Whether FreshBooks Premium includes Advanced Payments.** The monthly cards show $20 per month on Lite and Plus. One block on the same page says the add-on is included and does not, in the extract, name the plan in the same sentence.
 - **A permit filing in any of these products.** None of the pages checked for this guide describe sending a permit to a city.

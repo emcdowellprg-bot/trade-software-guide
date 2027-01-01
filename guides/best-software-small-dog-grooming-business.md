@@ -3,7 +3,7 @@ layout: guide
 title: Best software for a small dog grooming business
 description: Which of MoeGo, DaySmart Pet, Gingr, Groomer.io, Pawfinity, Jobber, and Housecall Pro fits a solo groomer or a shop of about 2–5. Booking, deposits, vaccine records, van routes, and prices checked December 5, 2026.
 trade: Dog grooming
-last_updated: 2026-12-05
+last_updated: 2027-01-01
 ---
 
 A small dog grooming business is usually buying software for a week of dogs that already come back: the six-week groom, the online book that has to stop when the table is full, the reminder and the deposit that keep a no-show from emptying the morning, the pet note and the rabies date, and the card taken at the table or in the van. A mobile week adds the order of the stops. This page compares [MoeGo](https://www.moego.pet/pricing), [DaySmart Pet](https://www.daysmart.com/pet/pricing/) (formerly 123Pet), [Gingr](https://www.gingrapp.com/pricing), [Groomer.io](https://get.groomer.io/pricing), [Pawfinity](https://www.pawfinity.com/pricing/), [Jobber](https://www.getjobber.com/pricing/), and [Housecall Pro](https://www.housecallpro.com/pricing/) on that work for a solo groomer or a shop of about two to five. It is a comparison of the vendors' pricing pages and help centers, checked on December 5, 2026. We have not run any of these products on a groom.
@@ -145,7 +145,7 @@ The [repeat article](https://help.moego.pet/en/articles/14039245-repeat-appointm
 
 **Payments and texts.** The [processing-fee article](https://help.moego.pet/en/articles/11271883-moego-pay-processing-fee-by-client) prints the rates to match if you pass the fee to the client: 2.9% plus 50 cents when the card is present, for a reader or tap to pay, and 3.4% plus 30 cents when it is not, for an online invoice, a card on file, or a card typed in. Client-paid fees are available with MoeGo Pay in permitted US states and in Australia. Debit surcharges can be turned off because some networks prohibit them.
 
-Plan SMS credits renew each cycle and unused credits expire. The [SMS article](https://help.moego.pet/en/articles/17086525-purchase-and-manage-sms-add-on-packages), dated September 23, 2026, sells add-on packages at $15 for 100 credits, $50 for 500, $90 for 1,000, $160 for 2,000, and $500 for 10,000. Purchased credits do not expire. From October 1 through December 31, 2026, those same prices include 150, 600, 1,250, 2,500, and 12,500 credits. Ultimate's card lists unlimited auto messages, including the appointment reminder, the rebook reminder, and the pay-online invoice. The comparison table still prints 900 SMS per van on mobile Ultimate, and 1,350 per location on salon Ultimate, next to the words "Unlimited auto message."
+Plan SMS credits renew each cycle and unused credits expire. The [SMS article](https://help.moego.pet/en/articles/17086525-purchase-and-manage-sms-add-on-packages), dated September 23, 2026, sells add-on packages at $15 for 100 credits, $50 for 500, $90 for 1,000, $160 for 2,000, and $500 for 10,000. Purchased credits do not expire. From October 1 through December 31, 2026, those same prices included 150, 600, 1,250, 2,500, and 12,500 credits. That holiday bonus ended December 31, 2026. Ultimate's card lists unlimited auto messages, including the appointment reminder, the rebook reminder, and the pay-online invoice. The comparison table still prints 900 SMS per van on mobile Ultimate, and 1,350 per location on salon Ultimate, next to the words "Unlimited auto message."
 
 ## DaySmart Pet
 
@@ -278,7 +278,7 @@ The pages print a monthly price. They do not print an annual price or a per-user
 </table>
 </div>
 
-Included SMS on the comparison tables: mobile Basic 200 per van, mobile Growth and Ultimate 900 per van, salon Basic 300 per location, salon Growth and Ultimate 1,350 per location. Ultimate also lists unlimited auto messages. Extra SMS packages, from the September 23, 2026 article, run from $15 to $500. Through December 31, 2026 those packages include the higher holiday credit counts. Card rates in the processing-fee article are 2.9% + $0.50 present and 3.4% + $0.30 not present.
+Included SMS on the comparison tables: mobile Basic 200 per van, mobile Growth and Ultimate 900 per van, salon Basic 300 per location, salon Growth and Ultimate 1,350 per location. Ultimate also lists unlimited auto messages. Extra SMS packages, from the September 23, 2026 article, run from $15 to $500. Through December 31, 2026 those packages included the higher holiday credit counts. That holiday bonus ended December 31, 2026. Card rates in the processing-fee article are 2.9% + $0.50 present and 3.4% + $0.30 not present.
 
 ### DaySmart Pet
 
@@ -561,7 +561,7 @@ Vendor pages only. Checked December 5, 2026. No affiliate links.
 - [Card on file](https://help.moego.pet/en/articles/12839195-moego-pay-card-on-file)
 - [Cancel and no-show fees](https://help.moego.pet/en/articles/13928127-appointment-cancel-no-show)
 - [Processing rates, 2.9% + $0.50 and 3.4% + $0.30](https://help.moego.pet/en/articles/11271883-moego-pay-processing-fee-by-client)
-- [SMS add-on packages and the 2026 holiday credits](https://help.moego.pet/en/articles/17086525-purchase-and-manage-sms-add-on-packages), September 23, 2026
+- [SMS add-on packages and the ended 2026 holiday credits](https://help.moego.pet/en/articles/17086525-purchase-and-manage-sms-add-on-packages), September 23, 2026
 
 **DaySmart Pet**
 

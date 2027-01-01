@@ -3,7 +3,7 @@ layout: guide
 title: ZenMaid vs Jobber for a recurring maid service
 description: Which fits a small residential maid service with weekly and every-other-week clients, ZenMaid or Jobber. Recurring scheduling, cleaner texts, checklists, booking, card charges, payroll, and per-user prices checked November 24, 2026.
 trade: House cleaning
-last_updated: 2026-11-24
+last_updated: 2027-01-01
 ---
 
 A recurring maid service is usually buying software for a week that is already booked: the Tuesday house, the every-other-week house, a text so the client expects the team, the checklist the cleaner marks off on the phone, the invoice or the card charge for that visit or for the month, and the hours or the percentage that become the cleaner's pay. This page compares [ZenMaid](https://get.zenmaid.com/pricing) and [Jobber](https://www.getjobber.com/pricing/) on that work for a small residential maid service or house-cleaning company. It is a comparison of the vendors' pricing pages and help centers, checked on November 24, 2026. We have not run either product on a house.
@@ -18,7 +18,7 @@ It is not a commercial janitorial system. It does not cover Housecall Pro, Squar
 
 ## Quick answer
 
-Prices below are the ones to budget. The pricing section has the date, the billing term, and the page each number came from. Jobber's card also shows a new-customer promotion for subscriptions started before November 30, 2026 at 11:59 p.m. PT. Budget the regular price. The promotion is printed separately in the pricing section.
+Prices below are the ones to budget. The pricing section has the date, the billing term, and the page each number came from. Jobber ran a new-customer promotion for subscriptions started before November 30, 2026 at 11:59 p.m. PT. That offer ended November 30, 2026. Budget the regular price. The ended promotion is printed separately in the pricing section.
 
 **One login, and the month stays at or under 40 appointments.** [ZenMaid Starter](https://get.zenmaid.com/pricing) is **$19 per month**. The owner profile is included. Starter includes scheduling, invoicing, and online payments through a Stripe or Square account you connect. It stops at 40 appointments in that month. Booking forms, digital checklists, cleaner GPS, and payroll are on Pro at **$39 per month**. SMS is extra on every plan.
 
@@ -223,7 +223,7 @@ Two calculations from the cost-article rates, not prices the pricing page prints
 
 Jobber's pricing page defines a user as anyone who opens the account, in the office or in the field, to view or manage the schedule. The same page says additional users are $29 per month. The Core help article says Core supports one user, so this table treats Core as one login. See unverified claims.
 
-The packs below are the 1-user, 5-user, and 10-user packs. The order in each price cell is the regular price: month-to-month, then monthly billing on a 1-year term, then annual prepay. The introductory prices are in the next table. Connect, Grow, and Plus are also sold in 15-user packs on that page. A company of this size does not need the 15-user pack to see the price.
+The packs below are the 1-user, 5-user, and 10-user packs. The order in each price cell is the regular price: month-to-month, then monthly billing on a 1-year term, then annual prepay. The ended introductory prices are in the next table. Connect, Grow, and Plus are also sold in 15-user packs on that page. A company of this size does not need the 15-user pack to see the price.
 
 <div class="table-scroll">
 <table>
@@ -304,7 +304,7 @@ The packs below are the 1-user, 5-user, and 10-user packs. The order in each pri
 </table>
 </div>
 
-The regular prices are the "then" figures on the card. The card also prints a lower introductory figure for new customers who subscribe before November 30, 2026 at 11:59 p.m. PT. On month-to-month and on the 1-year monthly term, the lower figure lasts three months. On the annual option, the card says the lower figure lasts 12 months. The page says the offer may vary by billing option and is for new customers only.
+The regular prices are the "then" figures on the card. On the check used for this guide, the card also printed a lower introductory figure for new customers who subscribed before November 30, 2026 at 11:59 p.m. PT. On month-to-month and on the 1-year monthly term, the lower figure lasted three months. On the annual option, the card said the lower figure lasted 12 months. The page said the offer may vary by billing option and was for new customers only. That offer ended November 30, 2026.
 
 <div class="table-scroll">
 <table>
@@ -312,9 +312,9 @@ The regular prices are the "then" figures on the card. The card also prints a lo
     <tr>
       <th>Plan</th>
       <th>Users</th>
-      <th>Intro, month-to-month, for 3 months</th>
-      <th>Intro, 1-year monthly, for 3 months</th>
-      <th>Intro, billed annually, for 12 months</th>
+      <th>Ended intro, month-to-month, for 3 months</th>
+      <th>Ended intro, 1-year monthly, for 3 months</th>
+      <th>Ended intro, billed annually, for 12 months</th>
     </tr>
   </thead>
   <tbody>
@@ -377,7 +377,7 @@ For an owner plus four cleaners, the cost-article arithmetic is ZenMaid Pro at $
 
 For ten people, the listed Jobber Grow pack is $399 month-to-month or $299 billed annually, and the Grow article's user cap matches that pack. The ZenMaid Pro arithmetic at the cost article's $14 rate is $165 for the owner plus nine profiles. Pro Max at the $24 rate is $265 for the same headcount. The 10-user Connect pack is on the pricing page at $229 billed annually, and the Connect article's cap is five users.
 
-Jobber's annual and 1-year prices are a one-year term. ZenMaid's FAQ says you can cancel anytime. Compare a Jobber annual price with a ZenMaid monthly price only after you have read both of those terms. The Jobber introductory column is a new-customer offer through November 30, 2026. The ZenMaid pages checked do not print an introductory subscription price.
+Jobber's annual and 1-year prices are a one-year term. ZenMaid's FAQ says you can cancel anytime. Compare a Jobber annual price with a ZenMaid monthly price only after you have read both of those terms. The Jobber introductory column was a new-customer offer through November 30, 2026. That offer ended November 30, 2026. The ZenMaid pages checked do not print an introductory subscription price.
 
 ## What to watch out for
 
@@ -393,7 +393,7 @@ Payroll is a different object in each product. ZenMaid Pro's article calculates 
 
 The message plan is easy to misread. ZenMaid's cards say limited, more, and all. The October 23, 2026 SMS article and the July 6, 2026 getting-started list do not draw that line in the same place. The customer reminder is on Starter in both. The on-my-way text is Pro Max in both. Confirm the others in the account before you buy Starter to get confirmation texts. SMS bundles are extra on every ZenMaid plan. Jobber's reminder line is Connect. On-my-way texts are excluded from Core, and the plan that adds them is not named. Two-way texting is Grow.
 
-Jobber's $29 and $149 prices, for one Core user and for five Connect users, are a one-year term when they are the annual figures. The no-commitment prices are $49 and $199. The lower introductory figures last three months, or 12 months on the annual column, for new customers who subscribe before November 30, 2026. ZenMaid's $19 and $39 are the month-to-month prices the pricing page prints.
+Jobber's $29 and $149 prices, for one Core user and for five Connect users, are a one-year term when they are the annual figures. The no-commitment prices are $49 and $199. The lower introductory figures lasted three months, or 12 months on the annual column, for new customers who subscribed before November 30, 2026. That offer ended November 30, 2026. ZenMaid's $19 and $39 are the month-to-month prices the pricing page prints.
 
 There is no cleaning package that moves Jobber's Grow or Plus tools onto Core. Optional quote choices, two-way texting, and location timers stay on Grow. Crew scheduling and the included Marketing Suite stay on Plus. ZenMaid's QuickBooks line is still marked coming soon. Jobber's pricing FAQ answers the accounting question with QuickBooks Online.
 
@@ -407,7 +407,7 @@ ZenMaid Starter, until the month hits 40 appointments. The calendar color key in
 
 **Five of us need the app. What bill should we expect?**
 
-On ZenMaid Pro, the owner is in the $39 base and the June 4, 2026 cost article charges each of the other four profiles $14, which is $95. That amount is not printed on the pricing page. Pro is the card with checklists, payroll, GPS, and booking forms. On Jobber, use a five-user plan. Connect is $199 month-to-month or $149 billed annually, with a one-year term on the annual price. That plan's article names automatic payments, and the card names reminders, checklists, time tracking, and QuickBooks Online. Grow is $299 month-to-month or $229 billed annually if the quote needs optional add-ons or you want location timers. A new-customer Jobber promotion lowers the first months for subscriptions started before November 30, 2026. Budget the regular price.
+On ZenMaid Pro, the owner is in the $39 base and the June 4, 2026 cost article charges each of the other four profiles $14, which is $95. That amount is not printed on the pricing page. Pro is the card with checklists, payroll, GPS, and booking forms. On Jobber, use a five-user plan. Connect is $199 month-to-month or $149 billed annually, with a one-year term on the annual price. That plan's article names automatic payments, and the card names reminders, checklists, time tracking, and QuickBooks Online. Grow is $299 month-to-month or $229 billed annually if the quote needs optional add-ons or you want location timers. A new-customer Jobber promotion lowered the first months for subscriptions started before November 30, 2026. That offer ended November 30, 2026. Budget the regular price.
 
 **Can the client pay a card without a phone call after each clean?**
 
@@ -451,7 +451,7 @@ Vendor pages only. Checked November 24, 2026. No affiliate links.
 
 **Jobber**
 
-- [Pricing, plan features, card rates, user definition, add-on prices, the introductory offer, and the trial](https://www.getjobber.com/pricing/)
+- [Pricing, plan features, card rates, user definition, add-on prices, the ended introductory offer, and the trial](https://www.getjobber.com/pricing/)
 - [The Core plan](https://help.getjobber.com/en/articles/the-core-plan/), updated November 18, 2026
 - [The Connect plan](https://help.getjobber.com/en/articles/the-connect-plan/), updated November 18, 2026
 - [The Grow plan](https://help.getjobber.com/en/articles/the-grow-plan/), updated November 18, 2026
@@ -478,4 +478,4 @@ Vendor pages only. Checked November 24, 2026. No affiliate links.
 - **Whether the Connect card and the help articles are naming the same checklist and time-tracking tools.** The Connect card lists checklists and time tracking. The checklist article, updated November 17, 2026, and the timesheets article, updated November 16, 2026, say those tools are on select plans and do not print the word Connect.
 - **Whether Jobber automatic payments use the published 2.9% + 30¢ card rate, and in which countries.** The pricing table has one card rate and does not list a separate card-on-file rate. The automatic-payments line on the pricing page says card processing rates apply and names the United States and Canada. The help article says select plans and also allows a saved bank account. The Connect article names the feature. Jobber Payments itself is described on Core for the United Kingdom as well.
 - **How Jobber's Xero sync behaves.** The pricing table names "QuickBooks Online and Xero sync" on the same line. The pricing FAQ says Jobber syncs with QuickBooks Online and does not describe Xero.
-- **How the Jobber annual introductory price is collected.** The card shows a per-month figure for 12 months, then the regular annual per-month figure, and the FAQ says an annual plan is billed for the full term at the start. This guide does not multiply those figures into a single charge.
+- **How the Jobber annual introductory price was collected.** The card showed a per-month figure for 12 months, then the regular annual per-month figure, and the FAQ says an annual plan is billed for the full term at the start. This guide does not multiply those figures into a single charge. That introductory offer ended November 30, 2026.

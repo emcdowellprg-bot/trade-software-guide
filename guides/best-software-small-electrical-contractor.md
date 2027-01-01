@@ -3,7 +3,7 @@ layout: guide
 title: Best software for a small electrical contractor
 description: Which of Jobber, Housecall Pro, Tradify, FieldEdge, and FreshBooks fits an owner-operator or a 2–10 person residential or light-commercial electrical shop. Scheduling, estimates, invoices, and prices checked November 30, 2026.
 trade: Electrical
-last_updated: 2026-11-30
+last_updated: 2027-01-01
 ---
 
 A small electrical contractor is usually buying software for a week that mixes a no-power call, a panel or EV-charger quote, a job that takes a second visit and a deposit, and an inspection agreement that should come back on the calendar. The same week needs an invoice the customer can pay, and often a price for the work that does not get rebuilt from scratch in the driveway. This page compares [Jobber](https://www.getjobber.com/pricing/), [Housecall Pro's electrical package](https://www.housecallpro.com/industries/electrical-contractor-software/), [Tradify](https://www.tradifyhq.com/pricing), [FieldEdge](https://fieldedge.com/pricing/), and [FreshBooks](https://www.freshbooks.com/pricing) on that work for an owner-operator or a shop of about two to ten people. It is a comparison of the vendors' pricing pages and help centers, checked on November 30, 2026. We have not run any of these products on a job.
@@ -22,7 +22,7 @@ The head-to-head on Jobber and that electrical package, including the one-off jo
 
 ## Quick answer
 
-Prices below are the ones to budget. The pricing section has the date, the billing term, and the page each number came from. Jobber is also running a new-customer discount through November 30, 2026. Housecall Pro's electrical cards show 50% off for three months. FreshBooks' pricing page shows 90% off for four months and calls it a limited-time Black Friday deal. Budget the regular price. The discounts are in the pricing section.
+Prices below are the ones to budget. The pricing section has the date, the billing term, and the page each number came from. Jobber ran a new-customer discount through November 30, 2026. That Jobber offer ended November 30, 2026. Housecall Pro's electrical cards show 50% off for three months. FreshBooks ran a limited-time Black Friday deal of 90% off for four months. Budget the regular price. The discounts are in the pricing section.
 
 **One login, a calendar, a quote, and an invoice.** [Jobber Core](https://help.getjobber.com/en/articles/the-core-plan/) is the one-person plan: **$29 per month billed annually**, or **$49 month-to-month**. Core includes the calendar, online booking, quotes, invoices, recurring jobs, and card payments. Payment schedules, a deposit and later invoices, are on every plan and are set up on a one-off job. The Core article says optional line items and on-my-way texts are not on Core. QuickBooks Online, checklists, and automatic charging of a saved card are named on Connect.
 
@@ -258,7 +258,7 @@ Card rates are from the [US fees article](https://support.freshbooks.com/hc/en-u
 
 A user is anyone who opens the account, in the office or in the field, to view or manage the schedule. The pricing page says additional users are $29 per month. The Core article says Core supports one user, so this table does not treat Core as a plan you add people to.
 
-The packs below are the 1-user, 5-user, and 10-user packs. The order in each price cell is month-to-month, then monthly billing on a 1-year term, then annual prepay. These are the regular prices, the ones to budget. A new-customer offer runs through November 30, 2026 at 11:59 p.m. PT. It is separate from the regular price.
+The packs below are the 1-user, 5-user, and 10-user packs. The order in each price cell is month-to-month, then monthly billing on a 1-year term, then annual prepay. These are the regular prices, the ones to budget. A new-customer offer ran through November 30, 2026 at 11:59 p.m. PT. That offer ended November 30, 2026. It is separate from the regular price.
 
 <div class="table-scroll">
 <table>
@@ -339,7 +339,7 @@ The packs below are the 1-user, 5-user, and 10-user packs. The order in each pri
 </table>
 </div>
 
-The intro prices on those packs, for new customers who subscribe before the offer ends, are separate from the regular price. Core: $30 for three months then $49, or $20 for three months then $39 on the 1-year monthly term, or $21 for 12 months then $29. Connect for one user: $84 for three months then $139, or $60 for three months then $119, or $70 for 12 months then $99. Connect for five users: $120 for three months then $199, or $85 for three months then $169, or $105 for 12 months then $149. Connect for ten users: $180 for three months then $299, or $130 for three months then $259, or $161 for 12 months then $229. Grow for one user: $120 for three months then $199, or $85 for three months then $169, or $105 for 12 months then $149. Grow for five users: $180 for three months then $299, or $130 for three months then $259, or $161 for 12 months then $229. Grow for ten users: $240 for three months then $399, or $175 for three months then $349, or $210 for 12 months then $299. Plus for five users: $300 for three months then $499, or $220 for three months then $439, or $280 for 12 months then $399. Plus for ten users: $360 for three months then $599, or $250 for three months then $499, or $315 for 12 months then $449. Budget the regular column.
+The intro prices on those packs, for new customers who subscribed before that offer ended on November 30, 2026, were separate from the regular price. Core: $30 for three months then $49, or $20 for three months then $39 on the 1-year monthly term, or $21 for 12 months then $29. Connect for one user: $84 for three months then $139, or $60 for three months then $119, or $70 for 12 months then $99. Connect for five users: $120 for three months then $199, or $85 for three months then $169, or $105 for 12 months then $149. Connect for ten users: $180 for three months then $299, or $130 for three months then $259, or $161 for 12 months then $229. Grow for one user: $120 for three months then $199, or $85 for three months then $169, or $105 for 12 months then $149. Grow for five users: $180 for three months then $299, or $130 for three months then $259, or $161 for 12 months then $229. Grow for ten users: $240 for three months then $399, or $175 for three months then $349, or $210 for 12 months then $299. Plus for five users: $300 for three months then $499, or $220 for three months then $439, or $280 for 12 months then $399. Plus for ten users: $360 for three months then $599, or $250 for three months then $499, or $315 for 12 months then $449. Budget the regular column.
 
 The cheaper regular columns are a 12-month term. Cancel a monthly 1-year plan early and Jobber keeps billing through the end of the year. An annual prepay is not refunded. Access continues until the term ends. Month-to-month with no commitment stops at the end of the current billing period. The trial is 14 days of Grow, with no credit card. Add-ons are not available during the trial.
 
@@ -461,7 +461,7 @@ No subscription dollar is published. The pricing page names Core, Demand AI, Fie
 
 The regular monthly prices and the annual totals below are the figures in the pricing-page data. The yearly control is labeled "Extra 10% Off." The annual totals are 10% off twelve months of the regular monthly price: $23 × 12 × 0.9 = $248.40, $43 × 12 × 0.9 = $464.40, and $70 × 12 × 0.9 = $756. Those amounts are the annual totals stored on the page. The [pricing article](https://support.freshbooks.com/hc/en-us/articles/360006873232-What-is-the-pricing) says a yearly plan is a 10% discount. Select has no price in that page data.
 
-The Black Friday line on the same page is 90% off for four months: Lite $2.30 against $23, Plus $4.30 against $43, and Premium $7 against $70. The page calls it a limited-time offer and does not, in the text extracted for this guide, print an end date. Budget the regular column. This guide does not say the 90% offer also cuts the annual total. The page does not say that.
+The Black Friday line on the November 30, 2026 check was 90% off for four months: Lite $2.30 against $23, Plus $4.30 against $43, and Premium $7 against $70. The page called it a limited-time offer and did not, in the text extracted for this guide, print an end date. That Black Friday 90% deal is no longer the offer on FreshBooks' pricing page. Budget the regular column. This guide does not say the 90% offer also cut the annual total. The page did not say that.
 
 <div class="table-scroll">
 <table>
@@ -471,7 +471,7 @@ The Black Friday line on the same page is 90% off for four months: Lite $2.30 ag
       <th>Clients, active and archived</th>
       <th>Monthly</th>
       <th>Annual total on the page</th>
-      <th>90% off, first 4 months</th>
+      <th>Ended 90% off, first 4 months</th>
     </tr>
   </thead>
   <tbody>
@@ -532,7 +532,7 @@ QuickBooks Online will drift if the same customers are edited in both products. 
 
 The import is not the history. FreshBooks counts archived clients against the cap, so a cleaned-up customer list can still force Premium. Deleting a client, not archiving them, is what frees a spot. Jobber's first QuickBooks connection can import clients and products once. FieldEdge's trial does not exist. The FAQ says the data move is part of onboarding, and it does not print a migration price.
 
-Jobber's $29 and $149 prices, for one Core user and for five Connect users, are a one-year term when they are the annual figures. The no-commitment prices are $49 and $199. The new-customer discount on Jobber's pricing page runs through November 30, 2026. Tradify's $47 and $51 are monthly, per login. Housecall Pro's $79 and $299 figures are the filled-in monthly prices. The 50% offer is three months. The annual fields were `$XX`. FreshBooks' $43 and $70 are monthly. The annual totals are $464.40 and $756. The 90% offer is four months.
+Jobber's $29 and $149 prices, for one Core user and for five Connect users, are a one-year term when they are the annual figures. The no-commitment prices are $49 and $199. Jobber ran a new-customer discount that ended November 30, 2026. Tradify's $47 and $51 are monthly, per login. Housecall Pro's $79 and $299 figures are the filled-in monthly prices. The 50% offer is three months. The annual fields were `$XX`. FreshBooks' $43 and $70 are monthly. The annual totals are $464.40 and $756. The ended 90% offer was four months.
 
 The vendor pages lead with results: hours saved, revenue growth, app-store ratings. Those are the vendors' figures. Nothing on this page comes from our using any of these products on a job.
 
@@ -568,7 +568,7 @@ Vendor pages only. Checked November 30, 2026. No affiliate links.
 
 **Jobber**
 
-- [Pricing, plan features, card rates, user definition, the trial, and the new-customer offer](https://www.getjobber.com/pricing/)
+- [Pricing, plan features, card rates, user definition, the trial, and the ended new-customer offer](https://www.getjobber.com/pricing/)
 - [Electrical product page](https://www.getjobber.com/industries/electrical-contractor-software/)
 - [The Core plan](https://help.getjobber.com/en/articles/the-core-plan/), updated November 27, 2026
 - [The Connect plan](https://help.getjobber.com/en/articles/the-connect-plan/), updated November 27, 2026
@@ -647,7 +647,7 @@ Wisetack's quote rules, and Housecall Pro appointments versus segments, are docu
 - **FieldEdge's price, contract length, extra mobile-license price, card rate, and office-user license.** No dollar amount was on the pricing page, the electrician page, or the payments page. Downgrades wait for the end of a contract period, and the length was not stated. The payments page says rates follow volume and does not print a percentage. The license counts are mobile-app licenses. The page does not say an office login is included or billed separately. GPS is described on the electrician page and is not a row in the plan table.
 - **What FieldEdge's advanced service agreement adds, and the price of Proposal Pro on Select or Premier.** The table says basic versus advanced and does not define the difference. Proposal Pro is included on Elite and is "Call for Pricing" on the other tiers.
 - **ServiceTitan's price, term, trial, and which package includes which feature group.** No dollar amount was on the pricing page. The checkmarks did not render. The page says all packages are available for in-home residential customers and that MAX pilots are launching for other business types. It does not say whether a light-commercial electrical shop can buy Core today.
-- **FreshBooks' Black Friday end date, and whether the 90% discount applies to the annual total.** The page calls the offer limited-time and prices it as four months off the monthly card. The extracted text did not include an end date. The annual totals on the page are the regular yearly figures.
+- **FreshBooks' Black Friday end date, and whether the 90% discount applied to the annual total.** The November 30 page called the offer limited-time and priced it as four months off the monthly card. The extracted text did not include an end date. The annual totals on the page are the regular yearly figures. That Black Friday 90% deal is no longer the offer on FreshBooks' pricing page.
 - **Whether FreshBooks Premium includes Advanced Payments, and whether Premium has a lower card rate.** The help article says Advanced Payments is included on Select and costs extra on other plans. The pricing page shows $20 per month on Lite and Plus, and one Premium rendering said the add-on is included. The Premium card says the plan includes lower card fees and capped ACH. The US fees article prints 2.9% + $0.30 for standard cards, says discounted rates go through product consultants, and says ACH caps are available on Select.
 - **Which FreshBooks plan includes recurring templates, deposits, e-signatures, and the payment schedule.** The recurring-template article and the invoice article do not name Lite, Plus, or Premium. The comparison table lists those rows. The checkmarks were not readable as a plan on the fetch used here.
 - **A permit filing in any of these products.** Jobber custom fields, named on Connect, can hold a value you define. Housecall Pro's electrical page says custom job and safety checklists, photos, and a digital record of the work make a job inspection-ready. It does not name a plan, and it does not describe sending a permit to a city. None of the other pages checked for this guide describe a permit filing either.
